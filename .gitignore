@@ -1,0 +1,64 @@
+# QuanticoBit.com — feito por Rodolfo Brandão (RodolfoBrandaOficial) · disponibilizado gratuitamente
+
+# --- SEGREDOS (nunca versionar) ---
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.token
+web.token
+api.token
+qbshield-sign.key
+tls/
+secrets/
+id_rsa*
+id_ed25519*
+
+# --- dados locais do QuanticoShield ---
+quarantine/
+sigs/
+logs/
+tray/
+*.log
+quanticoshield-relatorio-*.log
+config.json
+
+# --- build e binários ---
+dist/
+/qbshield
+/QuanticoShield
+*.exe
+*.dll
+*.dylib
+*.so
+*.dmg
+*.deb
+*.rpm
+*.msi
+*.app.zip
+*.test
+*.out
+coverage.*
+*.prof
+
+# --- ferramentas / editores / sistema ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+*.whl
+node_modules/
+.venv/
+venv/
+
+# --- arquivos temporários de teste ---
+/tmp/
+*.tmp
