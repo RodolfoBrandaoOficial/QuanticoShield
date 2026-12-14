@@ -1,5 +1,7 @@
 <p align="center"><img src="docs/img/banner.png" alt="QuanticoShield — por QuanticoBit" width="100%"></p>
 
+<p align="center">🌐 <b>Português</b> · <a href="README.en.md">English</a> · <a href="README.es.md">Español</a></p>
+
 <p align="center">
   <b>Antivírus, auditor de servidor e monitor de SSH / reverse shell em Go puro.</b><br>
   CLI · TUI · painel web e janela de app · API e SDK remotos · Docker · Linux, Windows, macOS e BSD<br>
@@ -7,23 +9,25 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/RodolfoBrandaOficial/qbshield/actions"><img alt="CI" src="https://img.shields.io/badge/CI-GitHub%20Actions-2b1d6e"></a>
+  <a href="https://github.com/RodolfoBrandaoOficial/QuanticoShield/actions"><img alt="CI" src="https://img.shields.io/badge/CI-GitHub%20Actions-2b1d6e"></a>
   <img alt="Go" src="https://img.shields.io/badge/Go-1.22%2B-00ADD8">
   <img alt="Dependências" src="https://img.shields.io/badge/depend%C3%AAncias-zero-4be28b">
   <img alt="Plataformas" src="https://img.shields.io/badge/plataformas-linux%20%7C%20windows%20%7C%20macos%20%7C%20bsd-5a4a99">
-  <img alt="Idioma" src="https://img.shields.io/badge/interface-PT--BR-green">
+  <img alt="Idiomas" src="https://img.shields.io/badge/docs-PT%20%7C%20EN%20%7C%20ES-green">
 </p>
 
 > Por [**QuanticoBit**](https://www.quanticobit.com) · [rodolfobrandao.com.br](https://rodolfobrandao.com.br)
 
 ---
 
-> **Sobre este projeto.** Idealizado, dirigido e publicado por **Rodolfo Brandão ([@RodolfoBrandaOficial](https://github.com/RodolfoBrandaOficial) · QuanticoBit)**. O código foi desenvolvido com **assistência de IA (Claude, da Anthropic)** sob a direção dele, com **testes automatizados e revisão de segurança** (veja [SECURITY.md](SECURITY.md)). Disponibilizado **gratuitamente**. Cada arquivo de código leva a assinatura da QuanticoBit.com.
+> **Sobre este projeto.** Idealizado, dirigido e publicado por **Rodolfo Brandão ([@RodolfoBrandaoOficial](https://github.com/RodolfoBrandaoOficial) · QuanticoBit)**. O código foi desenvolvido com **assistência de IA (Claude, da Anthropic)** sob a direção dele, com **testes automatizados e revisão de segurança** (veja [SECURITY.md](SECURITY.md)). Disponibilizado **gratuitamente**. Cada arquivo de código leva a assinatura da QuanticoBit.com.
 
 ## Sumário
 [Por que existe](#por-que-existe) · [Capturas de tela](#capturas-de-tela) · [Início rápido](#início-rápido) · [Recursos](#recursos) · [O que detecta](#o-que-ele-detecta) · [Bases de vírus](#bases-de-vírus-e-licenças) · [Gerência remota, SDK e Docker](#gerência-remota-sdk-e-docker) · [Segurança](#segurança-do-próprio-qb-shield) · [Compilar](#compilar) · [Limitações](#limitações-leia) · [Contribuir](#contribuir) · [Apoie o projeto](#apoie-o-projeto-pix)
 
 Site: **[shield.quanticobit.com](https://shield.quanticobit.com)** · código do site em [`site/`](site/)
+
+📚 **Documentação em outros idiomas / Documentation / Documentación:** [English](README.en.md) · [Español](README.es.md) · [docs/README.md](docs/README.md)
 
 ## Por que existe
 Servidores de hospedagem (Apache/Nginx + PHP, aaPanel, cPanel…) são infectados por webshells, mineradores e túneis SSH reversos que antivírus de desktop não enxergam. O QuanticoShield junta, **numa só ferramenta**, a varredura de arquivos (ClamAV + YARA + heurísticas) e a auditoria do sistema (conexões, processos, SSH, persistência), com interface amigável e tudo em **um binário estático sem dependências**.

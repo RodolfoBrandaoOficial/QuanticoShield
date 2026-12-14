@@ -1,5 +1,7 @@
 # Instalação
 
+> 🌐 **Português** · [English](en/INSTALL.md) · [Español](es/INSTALL.md)
+
 ## Linux / FreeBSD / OpenBSD
 ```bash
 tar xzf qbshield-1.0.2-linux-amd64.tar.gz && cd qbshield-1.0.2-linux-amd64

@@ -1,6 +1,8 @@
 <!-- QuanticoBit.com — feito por Rodolfo Brandão (RodolfoBrandaOficial) · disponibilizado gratuitamente -->
 # Ferramentas de manutenção
 
+> 🌐 **Português** · [English](en/TOOLS.md) · [Español](es/TOOLS.md)
+
 Disponíveis no painel (menu lateral) e na CLI: `qbshield tools <ferramenta>`.
 
 | Ferramenta | O que faz | Segurança |

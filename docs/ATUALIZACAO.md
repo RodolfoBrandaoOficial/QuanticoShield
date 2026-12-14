@@ -1,10 +1,12 @@
 <!-- QuanticoBit.com — feito por Rodolfo Brandão (RodolfoBrandaOficial) · disponibilizado gratuitamente -->
 # Atualização automática
 
+> 🌐 **Português** · [English](en/UPDATES.md) · [Español](es/UPDATES.md)
+
 | O quê | Quando | Como |
 |---|---|---|
 | Bases de vírus (YARA, IPs, ClamAV) | a cada `auto_update_hours` (padrão 6 h) | `qbshield update` |
-| **O programa** | a cada 24 h se `auto_update_app: true` (os instaladores ligam) | `qbshield selfupdate` |
+| **O programa** | a cada 24 h se `auto_update_app: true` (**padrão: ligado**; no macOS, dentro do `.app`, apenas avisa) | `qbshield selfupdate` |
 
 ## Segurança da autoatualização
 1. Só HTTPS e só hosts do GitHub (`api.github.com`, `github.com`, `*.githubusercontent.com`).
@@ -19,9 +21,9 @@
 
 ## Configuração (`config.json`)
 ```json
-{ "auto_update_app": true, "update_repo": "RodolfoBrandaOficial/qbshield", "update_pubkey": "" }
+{ "auto_update_app": true, "update_repo": "RodolfoBrandaoOficial/QuanticoShield", "update_pubkey": "" }
 ```
 Trocou o nome do repositório? Ajuste `update_repo`. Para desligar: `"auto_update_app": false`.
 
 ## Publicando um release
-Crie a tag `vX.Y.Z`; o workflow `release.yml` compila tudo e anexa os pacotes + `SHA256SUMS` ao Release. Os nomes dos pacotes (`qbshield-<versão>-<os>-<arch>.tar.gz|.zip`) são os que o autoatualizador procura.
+Veja o passo a passo em [PUBLICAR.md](PUBLICAR.md). Resumo: crie a tag `vX.Y.Z`; o workflow `release.yml` compila tudo e anexa os pacotes + `SHA256SUMS` ao Release. Os nomes dos pacotes (`qbshield-<versão>-<os>-<arch>.tar.gz|.zip`) são os que o autoatualizador procura.

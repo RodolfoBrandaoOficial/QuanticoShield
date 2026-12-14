@@ -1,5 +1,7 @@
 # SSH e reverse shell — o que o QuanticoShield procura
 
+> 🌐 **Português** · [English](en/SSH_REVERSE_SHELL.md) · [Español](es/SSH_REVERSE_SHELL.md)
+
 ## Reverse shell (processo ligado para fora)
 `qbshield net` e `qbshield proc` marcam como **CRÍTICO**:
 - `bash`, `sh`, `nc`, `ncat`, `socat`, `cmd`, `powershell` com conexão ESTABLISHED para IP público;

@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.5.2
+- **Menos falsos positivos** (revisão de um relatório real no macOS, onde ~168 alertas eram falsos):
+  - Código-fonte (`.go`), regras (`.yar`/`.yara`) e documentação (`.md`) não geram mais alerta de YARA — o próprio QuanticoShield (e qualquer ferramenta de segurança) guarda exemplos de malware nesses arquivos.
+  - Regras genéricas da comunidade não são mais aplicadas a mídia e dados (`.mov`, `.m4v`, `.jpg`, `.strings`, modelos…) nem a programas dentro de `/Applications/*.app`, `/System` e pastas do Windows/Program Files. Hash, ClamAV e as regras próprias continuam valendo em todo lugar.
+  - Regras que só identificam o tipo do arquivo (`is__osx`…) ou indícios fracos (`possible_*`) deixam de aparecer como detecção.
+  - Achados dentro de `.dmg`/`.iso`/`.pkg`/`.deb` viram "suspeito", não "malware", com a explicação de que o instalador contém outro programa.
+  - Guardião (macOS): serviços da Apple como `rapportd` (AirDrop/Handoff), `sharingd` e `ControlCenter` não disparam mais "nova porta aberta".
+  - Auditoria (macOS): caminhos de log (`StandardOutPath`/`StandardErrorPath`) em `/tmp` dentro de um `.plist` não contam mais como "comando suspeito".
+  - Testes de regressão em `internal/core/fp_test.go` (a webshell `.php` continua sendo detectada).
+
+## 1.5.1
+- **Autoatualização corrigida e ligada por padrão.** O repositório padrão agora é `RodolfoBrandaoOficial/QuanticoShield` (configs antigas migram sozinhas) e o programa procura versões novas no GitHub a cada 24 h, instala só se o SHA-256 do pacote bater com o `SHA256SUMS` do mesmo release e reinicia sozinho.
+- **Windows:** a atualização agora troca `QuanticoShield.exe` (janela, sem console) e `qbshield.exe` (linha de comando) cada um pelo seu arquivo — antes poderia trocar o app pela versão com console e trazer de volta as telas pretas.
+- **macOS:** o `.app` assinado não se atualiza sozinho (trocar o executável invalida a assinatura); o app avisa que há versão nova e basta baixar o `.dmg`.
+- Reinício após atualizar funciona em todos os sistemas (o novo processo espera a porta ser liberada).
+- **Documentação em 3 idiomas** (português, inglês e espanhol): `README.md`, `README.en.md`, `README.es.md` e todos os guias em `docs/` (PT), `docs/en/` e `docs/es/`, com seletor de idioma no topo e índice em [docs/README.md](docs/README.md). A interface do app continua em português.
+- Novo guia [docs/PUBLICAR.md](docs/PUBLICAR.md): subir o projeto (com as imagens), criar o release e onde vai o `SHA256SUMS`.
+
 ## 1.5.0
 - **Ícone novo, com fundo branco** (quadrado arredondado branco + Q roxo) em todo lugar: janela do app, aba/favicon, Dock e Launchpad do macOS (`.icns`), `.deb`/menu do Linux, site e **dentro do próprio `QuanticoShield.exe`** (recurso de ícone embutido, vale para amd64, arm64 e 386 — aparece no Explorer, na barra de tarefas e nos atalhos). Gerador: `installers/make_icons.py`; recurso do Windows: `installers/make_winres.py`.
 - **Bandeja do Windows (perto do relógio) com ícone de estado**: 🟢 verde = protegido · 🟡 amarelo = atenção (tempo real desligado) · 🔴 vermelho = ameaça pendente / achado crítico · ⚪ cinza = parado. Atualiza sozinho a cada ~6 s, mostra o estado no balão ao passar o mouse e avisa com uma notificação quando surge uma ameaça. Menu: abrir, análise rápida, tempo real (com ✔), relatório `.log`, sobre e sair.

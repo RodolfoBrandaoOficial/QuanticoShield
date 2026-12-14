@@ -1,6 +1,8 @@
 <!-- QuanticoBit.com — feito por Rodolfo Brandão (RodolfoBrandaOficial) · disponibilizado gratuitamente -->
 # Aplicativo (janela + segundo plano)
 
+> 🌐 **Português** · [English](en/APP.md) · [Español](es/APP.md)
+
 `qbshield app` abre o QuanticoShield como um aplicativo. Por baixo, a proteção roda **em segundo plano** (o mesmo processo do serviço) e a janela é só uma tela dele:
 
 - **Fechar a janela não interrompe nada**: varreduras, proteção em tempo real, agendador e atualização continuam.
@@ -44,7 +46,7 @@
 O `.app` leva os binários Intel e Apple Silicon e escolhe o certo. Para gerar você mesmo:
 
 ```bash
-installers/make-macos-app.sh 1.5.0 caminho/qbshield-amd64 caminho/qbshield-arm64 saida/
+installers/make-macos-app.sh 1.5.2 caminho/qbshield-amd64 caminho/qbshield-arm64 saida/
 # no macOS também cria o .dmg real (hdiutil) e assina de forma ad-hoc
 ```
 

@@ -1,6 +1,8 @@
 <!-- QuanticoBit.com — feito por Rodolfo Brandão (RodolfoBrandaOficial) · disponibilizado gratuitamente -->
 # QuanticoShield no Windows
 
+> 🌐 **Português** · [English](en/WINDOWS.md) · [Español](es/WINDOWS.md)
+
 ## Instalar
 1. Extraia `qbshield-<versão>-windows-amd64.zip` (ou `-arm64` para PCs com Snapdragon/ARM, `-386` para 32 bits).
 2. **Instalar-QuanticoShield.bat** (sem administrador) cria atalhos e instala em `%LOCALAPPDATA%\QuanticoShield`.

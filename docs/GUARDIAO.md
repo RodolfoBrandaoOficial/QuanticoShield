@@ -1,6 +1,8 @@
 <!-- QuanticoBit.com — feito por Rodolfo Brandão (RodolfoBrandaOficial) · disponibilizado gratuitamente -->
 # Guardião de intrusos
 
+> 🌐 **Português** · [English](en/GUARDIAN.md) · [Español](es/GUARDIAN.md)
+
 Roda junto com a **proteção em tempo real** (ligue em *Tempo Real* ou tecla `4` no terminal). A cada 20 s compara o estado do sistema com o anterior e avisa **só do que mudou**. É **somente leitura**: nunca bloqueia nem apaga nada sozinho; sugere o comando (ex.: `sudo ufw deny from IP`) e você decide.
 
 | Monitor | O que vigia | Nível |

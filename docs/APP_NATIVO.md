@@ -1,6 +1,8 @@
 <!-- QuanticoBit.com — feito por Rodolfo Brandão (RodolfoBrandaOficial) · disponibilizado gratuitamente -->
 # Além do terminal e do navegador: janela de app e app nativo
 
+> 🌐 **Português** · [English](en/NATIVE_APP.md) · [Español](es/NATIVE_APP.md)
+
 | Opção | Estado | Como |
 |---|---|---|
 | CLI / TUI | pronto | `qbshield scan`, `qbshield tui` |

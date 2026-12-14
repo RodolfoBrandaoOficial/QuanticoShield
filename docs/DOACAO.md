@@ -1,5 +1,7 @@
 # Apoie o QuanticoShield
 
+> 🌐 **Português** · [English](en/DONATE.md) · [Español](es/DONATE.md)
+
 Projeto mantido por [QuanticoBit](https://www.quanticobit.com) / [Rodolfo Brandão](https://rodolfobrandao.com.br).
 
 ![QR Pix](img/pix-qr.png)

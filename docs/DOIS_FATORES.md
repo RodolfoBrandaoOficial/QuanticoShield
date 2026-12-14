@@ -1,6 +1,8 @@
 <!-- QuanticoBit.com — feito por Rodolfo Brandão (RodolfoBrandaOficial) · disponibilizado gratuitamente -->
 # Autenticação em dois fatores (2FA)
 
+> 🌐 **Português** · [English](en/TWO_FACTOR.md) · [Español](es/TWO_FACTOR.md)
+
 TOTP (RFC 6238; SHA-1, 6 dígitos, 30 s), compatível com Google Authenticator, Microsoft Authenticator, Authy, 1Password e Bitwarden.
 
 ## Ativar

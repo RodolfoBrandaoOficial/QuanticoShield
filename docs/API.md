@@ -1,5 +1,7 @@
 # API de gerenciamento remoto
 
+> 🌐 **Português** · [English](en/API.md) · [Español](es/API.md)
+
 O QuanticoShield expõe a mesma API REST (JSON) que o painel usa. **O acesso remoto vem desligado.**
 
 ## Habilitar
