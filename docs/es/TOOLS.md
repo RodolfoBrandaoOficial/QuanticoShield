@@ -1,4 +1,4 @@
-<!-- QuanticoBit.com — hecho por Rodolfo Brandão (RodolfoBrandaOficial) · gratuito -->
+<!-- QuanticoBit.com — hecho por Rodolfo Brandão (RodolfoBrandaoOficial) · gratuito -->
 # Herramientas de mantenimiento
 
 > 🌐 [Português](../FERRAMENTAS.md) · [English](../en/TOOLS.md) · **Español**

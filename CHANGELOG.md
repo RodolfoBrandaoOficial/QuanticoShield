@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.3
+- **Endereço do GitHub corrigido em todo o projeto:** o usuário é `RodolfoBrandaoOficial` (com dois "o") e o repositório é `QuanticoShield`: <https://github.com/RodolfoBrandaoOficial/QuanticoShield>. O nome do usuário errado (`RodolfoBrandaOficial`) aparecia na tela Sobre, no relatório `.log`, no `LICENSE`, no cabeçalho dos arquivos e na documentação; tudo foi corrigido.
+- A atualização automática também migra configs que apontavam para `RodolfoBrandaoOficial/qbshield` (nome de repositório errado) para o repositório oficial.
+
 ## 1.5.2
 - **O GitHub agora abre em inglês:** `README.md` é o inglês; o português virou `README.pt.md` (o espanhol continua `README.es.md`) e o índice `docs/README.md` lista o inglês primeiro.
 - **Menos falsos positivos** (revisão de um relatório real no macOS, onde ~168 alertas eram falsos):
@@ -43,7 +47,7 @@
 - **Relatório `.log`** do que foi localizado: botão no app, bandeja, `qbshield report` e `GET /api/report` ([docs/RELATORIO.md](docs/RELATORIO.md)).
 - **Temas de cor** (🎨 no topo): Automático, Verde, Azul, Roxo, Laranja, Rosa, Vermelho e Grafite; a escolha fica salva.
 - **Ordenar listas** por tamanho, nome, data e caminho: ameaças e pastas contaminadas, Quarentena, Fundo do Baú, Desinstalador e Itens de Início.
-- **Tela Sobre**: desenvolvido por QuanticoBit · Rodolfo Brandão (RodolfoBrandaOficial), versão, licença, sites, dados da máquina, bases e Segurança do Windows; créditos também na barra lateral e no menu da bandeja. `qbshield about`.
+- **Tela Sobre**: desenvolvido por QuanticoBit · Rodolfo Brandão (RodolfoBrandaoOficial), versão, licença, sites, dados da máquina, bases e Segurança do Windows; créditos também na barra lateral e no menu da bandeja. `qbshield about`.
 - **Bandeja** (Windows e macOS) com Análise rápida, tempo real, relatório e Sobre (`qbshield app --action flash|realtime|report|about`).
 - **Windows ARM64** e 32 bits incluem `QuanticoShield.exe` (aplicativo). Antivírus padrão do Windows: veja a explicação honesta em [docs/WINDOWS.md](docs/WINDOWS.md).
 - Licença **MIT** e `.gitignore` completo (segredos, dados locais, binários).

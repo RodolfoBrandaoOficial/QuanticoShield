@@ -1,4 +1,4 @@
-<!-- QuanticoBit.com — hecho por Rodolfo Brandão (RodolfoBrandaOficial) · gratuito -->
+<!-- QuanticoBit.com — hecho por Rodolfo Brandão (RodolfoBrandaoOficial) · gratuito -->
 # Docker
 
 > 🌐 [Português](../DOCKER.md) · [English](../en/DOCKER.md) · **Español**

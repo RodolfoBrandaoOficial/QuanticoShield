@@ -1,4 +1,4 @@
-<!-- QuanticoBit.com — hecho por Rodolfo Brandão (RodolfoBrandaOficial) · gratuito -->
+<!-- QuanticoBit.com — hecho por Rodolfo Brandão (RodolfoBrandaoOficial) · gratuito -->
 # Autenticación en dos factores (2FA)
 
 > 🌐 [Português](../DOIS_FATORES.md) · [English](../en/TWO_FACTOR.md) · **Español**

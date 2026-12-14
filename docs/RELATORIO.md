@@ -1,4 +1,4 @@
-<!-- QuanticoBit.com — feito por Rodolfo Brandão (RodolfoBrandaOficial) · disponibilizado gratuitamente -->
+<!-- QuanticoBit.com — feito por Rodolfo Brandão (RodolfoBrandaoOficial) · disponibilizado gratuitamente -->
 # Relatório `.log` (para enviar a quem está ajudando)
 
 > 🌐 **Português** · [English](en/REPORT.md) · [Español](es/REPORT.md)

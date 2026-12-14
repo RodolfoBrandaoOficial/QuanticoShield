@@ -1,4 +1,4 @@
-<!-- QuanticoBit.com — feito por Rodolfo Brandão (RodolfoBrandaOficial) · disponibilizado gratuitamente -->
+<!-- QuanticoBit.com — feito por Rodolfo Brandão (RodolfoBrandaoOficial) · disponibilizado gratuitamente -->
 # Atualização automática
 
 > 🌐 **Português** · [English](en/UPDATES.md) · [Español](es/UPDATES.md)

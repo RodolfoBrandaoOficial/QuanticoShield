@@ -1,4 +1,4 @@
-<!-- QuanticoBit.com — made by Rodolfo Brandão (RodolfoBrandaOficial) · free of charge -->
+<!-- QuanticoBit.com — made by Rodolfo Brandão (RodolfoBrandaoOficial) · free of charge -->
 # Publishing on GitHub (code, images and release)
 
 > 🌐 [Português](../PUBLICAR.md) · **English** · [Español](../es/PUBLISHING.md)

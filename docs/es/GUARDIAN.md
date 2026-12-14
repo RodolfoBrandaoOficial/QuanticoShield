@@ -1,4 +1,4 @@
-<!-- QuanticoBit.com — hecho por Rodolfo Brandão (RodolfoBrandaOficial) · gratuito -->
+<!-- QuanticoBit.com — hecho por Rodolfo Brandão (RodolfoBrandaoOficial) · gratuito -->
 # Guardián de intrusos
 
 > 🌐 [Português](../GUARDIAO.md) · [English](../en/GUARDIAN.md) · **Español**

@@ -1,4 +1,4 @@
-# QuanticoBit.com — feito por Rodolfo Brandão (RodolfoBrandaOficial) · disponibilizado gratuitamente
+# QuanticoBit.com — feito por Rodolfo Brandão (RodolfoBrandaoOficial) · disponibilizado gratuitamente
 openapi: 3.0.3
 info: { title: QuanticoShield API, version: 1.4.0, description: "API de gerenciamento do QuanticoShield (QuanticoBit). HTTPS (TLS 1.3) + Bearer token." }
 servers: [ { url: "https://{host}:8766", variables: { host: { default: localhost } } } ]

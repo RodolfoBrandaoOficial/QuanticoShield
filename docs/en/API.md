@@ -1,4 +1,4 @@
-<!-- QuanticoBit.com — made by Rodolfo Brandão (RodolfoBrandaOficial) · free of charge -->
+<!-- QuanticoBit.com — made by Rodolfo Brandão (RodolfoBrandaoOficial) · free of charge -->
 # Remote management API
 
 > 🌐 [Português](../API.md) · **English** · [Español](../es/API.md)

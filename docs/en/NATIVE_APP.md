@@ -1,4 +1,4 @@
-<!-- QuanticoBit.com — made by Rodolfo Brandão (RodolfoBrandaOficial) · free of charge -->
+<!-- QuanticoBit.com — made by Rodolfo Brandão (RodolfoBrandaoOficial) · free of charge -->
 # Beyond the terminal and the browser: app window and native app
 
 > 🌐 [Português](../APP_NATIVO.md) · **English** · [Español](../es/NATIVE_APP.md)

@@ -1,4 +1,4 @@
-<!-- QuanticoBit.com — made by Rodolfo Brandão (RodolfoBrandaOficial) · free of charge -->
+<!-- QuanticoBit.com — made by Rodolfo Brandão (RodolfoBrandaoOficial) · free of charge -->
 # Intruder Guardian
 
 > 🌐 [Português](../GUARDIAO.md) · **English** · [Español](../es/GUARDIAN.md)

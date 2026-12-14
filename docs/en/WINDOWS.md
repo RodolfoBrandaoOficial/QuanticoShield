@@ -1,4 +1,4 @@
-<!-- QuanticoBit.com — made by Rodolfo Brandão (RodolfoBrandaOficial) · free of charge -->
+<!-- QuanticoBit.com — made by Rodolfo Brandão (RodolfoBrandaoOficial) · free of charge -->
 # QuanticoShield on Windows
 
 > 🌐 [Português](../WINDOWS.md) · **English** · [Español](../es/WINDOWS.md)

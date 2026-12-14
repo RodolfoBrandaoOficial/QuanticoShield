@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# QuanticoBit.com — feito por Rodolfo Brandão (RodolfoBrandaOficial) · disponibilizado gratuitamente
+# QuanticoBit.com — feito por Rodolfo Brandão (RodolfoBrandaoOficial) · disponibilizado gratuitamente
 # Compila o QuanticoShield para todos os sistemas. Só precisa do Go (1.22+); sem CGO e sem dependências externas.
 set -euo pipefail
-VERSION="${VERSION:-1.5.2}"
+VERSION="${VERSION:-1.5.3}"
 cd "$(dirname "$0")"
 rm -rf dist && mkdir -p dist/bin
 LDFLAGS="-s -w -X quanticobit.com/qbshield/internal/core.Version=${VERSION}"

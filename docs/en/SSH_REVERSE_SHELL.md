@@ -1,4 +1,4 @@
-<!-- QuanticoBit.com — made by Rodolfo Brandão (RodolfoBrandaOficial) · free of charge -->
+<!-- QuanticoBit.com — made by Rodolfo Brandão (RodolfoBrandaoOficial) · free of charge -->
 # SSH and reverse shell — what QuanticoShield looks for
 
 > 🌐 [Português](../SSH_E_REVERSE_SHELL.md) · **English** · [Español](../es/SSH_REVERSE_SHELL.md)

@@ -1,4 +1,4 @@
-<!-- QuanticoBit.com — hecho por Rodolfo Brandão (RodolfoBrandaOficial) · gratuito -->
+<!-- QuanticoBit.com — hecho por Rodolfo Brandão (RodolfoBrandaoOficial) · gratuito -->
 # Apoya a QuanticoShield
 
 > 🌐 [Português](../DOACAO.md) · [English](../en/DONATE.md) · **Español**

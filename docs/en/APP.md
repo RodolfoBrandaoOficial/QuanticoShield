@@ -1,4 +1,4 @@
-<!-- QuanticoBit.com — made by Rodolfo Brandão (RodolfoBrandaOficial) · free of charge -->
+<!-- QuanticoBit.com — made by Rodolfo Brandão (RodolfoBrandaoOficial) · free of charge -->
 # Application (window + background)
 
 > 🌐 [Português](../APP.md) · **English** · [Español](../es/APP.md)
@@ -46,7 +46,7 @@
 The `.app` carries both Intel and Apple Silicon binaries and picks the right one. To build it yourself:
 
 ```bash
-installers/make-macos-app.sh 1.5.2 path/qbshield-amd64 path/qbshield-arm64 out/
+installers/make-macos-app.sh 1.5.3 path/qbshield-amd64 path/qbshield-arm64 out/
 # on macOS it also creates the real .dmg (hdiutil) and signs ad-hoc
 ```
 
