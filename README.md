@@ -1,189 +1,192 @@
-<p align="center"><img src="docs/img/banner.png" alt="QuanticoShield — por QuanticoBit" width="100%"></p>
+<p align="center"><img src="docs/img/banner.png" alt="QuanticoShield — by QuanticoBit" width="100%"></p>
 
-<p align="center">🌐 <b>Português</b> · <a href="README.en.md">English</a> · <a href="README.es.md">Español</a></p>
+<p align="center">🌐 <a href="README.pt.md">Português</a> · <b>English</b> · <a href="README.es.md">Español</a></p>
 
 <p align="center">
-  <b>Antivírus, auditor de servidor e monitor de SSH / reverse shell em Go puro.</b><br>
-  CLI · TUI · painel web e janela de app · API e SDK remotos · Docker · Linux, Windows, macOS e BSD<br>
-  <i>Gratuito · feito por Rodolfo Brandão — <a href="https://quanticobit.com">QuanticoBit.com</a></i>
+  <b>Antivirus, server auditor and SSH / reverse shell monitor in pure Go.</b><br>
+  CLI · TUI · web panel and app window · remote API and SDKs · Docker · Linux, Windows, macOS and BSD<br>
+  <i>Free · made by Rodolfo Brandão — <a href="https://quanticobit.com">QuanticoBit.com</a></i>
 </p>
 
 <p align="center">
   <a href="https://github.com/RodolfoBrandaoOficial/QuanticoShield/actions"><img alt="CI" src="https://img.shields.io/badge/CI-GitHub%20Actions-2b1d6e"></a>
   <img alt="Go" src="https://img.shields.io/badge/Go-1.22%2B-00ADD8">
-  <img alt="Dependências" src="https://img.shields.io/badge/depend%C3%AAncias-zero-4be28b">
-  <img alt="Plataformas" src="https://img.shields.io/badge/plataformas-linux%20%7C%20windows%20%7C%20macos%20%7C%20bsd-5a4a99">
-  <img alt="Idiomas" src="https://img.shields.io/badge/docs-PT%20%7C%20EN%20%7C%20ES-green">
+  <img alt="Dependencies" src="https://img.shields.io/badge/dependencies-zero-4be28b">
+  <img alt="Platforms" src="https://img.shields.io/badge/platforms-linux%20%7C%20windows%20%7C%20macos%20%7C%20bsd-5a4a99">
+  <img alt="Languages" src="https://img.shields.io/badge/docs-PT%20%7C%20EN%20%7C%20ES-green">
 </p>
 
-> Por [**QuanticoBit**](https://www.quanticobit.com) · [rodolfobrandao.com.br](https://rodolfobrandao.com.br)
+> By [**QuanticoBit**](https://www.quanticobit.com) · [rodolfobrandao.com.br](https://rodolfobrandao.com.br)
 
 ---
 
-> **Sobre este projeto.** Idealizado, dirigido e publicado por **Rodolfo Brandão ([@RodolfoBrandaoOficial](https://github.com/RodolfoBrandaoOficial) · QuanticoBit)**. O código foi desenvolvido com **assistência de IA (Claude, da Anthropic)** sob a direção dele, com **testes automatizados e revisão de segurança** (veja [SECURITY.md](SECURITY.md)). Disponibilizado **gratuitamente**. Cada arquivo de código leva a assinatura da QuanticoBit.com.
+> **About this project.** Conceived, directed and published by **Rodolfo Brandão ([@RodolfoBrandaoOficial](https://github.com/RodolfoBrandaoOficial) · QuanticoBit)**. The code was developed with **AI assistance (Claude, by Anthropic)** under his direction, with **automated tests and a security review** (see [SECURITY.md](SECURITY.md)). Released **free of charge**. Every source file carries the QuanticoBit.com signature.
+>
+> ℹ️ The app interface is in Brazilian Portuguese; the documentation is available in Portuguese, English and Spanish.
 
-## Sumário
-[Por que existe](#por-que-existe) · [Capturas de tela](#capturas-de-tela) · [Início rápido](#início-rápido) · [Recursos](#recursos) · [O que detecta](#o-que-ele-detecta) · [Bases de vírus](#bases-de-vírus-e-licenças) · [Gerência remota, SDK e Docker](#gerência-remota-sdk-e-docker) · [Segurança](#segurança-do-próprio-qb-shield) · [Compilar](#compilar) · [Limitações](#limitações-leia) · [Contribuir](#contribuir) · [Apoie o projeto](#apoie-o-projeto-pix)
+## Contents
+[Why it exists](#why-it-exists) · [Screenshots](#screenshots) · [Install](#install-with-service-real-time-and-automatic-updates) · [Quick start](#quick-start) · [Features](#features) · [What it detects](#what-it-detects) · [Virus databases](#virus-databases-and-licenses) · [Remote management, SDK and Docker](#remote-management-sdk-and-docker) · [Security](#security-of-quanticoshield-itself) · [Build](#build) · [Limitations](#limitations-please-read) · [Contributing](#contributing) · [Support the project](#support-the-project-pix)
 
-Site: **[shield.quanticobit.com](https://shield.quanticobit.com)** · código do site em [`site/`](site/)
+Website: **[shield.quanticobit.com](https://shield.quanticobit.com)** · site source in [`site/`](site/)
 
-📚 **Documentação em outros idiomas / Documentation / Documentación:** [English](README.en.md) · [Español](README.es.md) · [docs/README.md](docs/README.md)
+📚 **Documentation in English:** [Installation](docs/en/INSTALL.md) · [App](docs/en/APP.md) · [Windows](docs/en/WINDOWS.md) · [Intruder Guardian](docs/en/GUARDIAN.md) · [Updates](docs/en/UPDATES.md) · [Publishing](docs/en/PUBLISHING.md) · [Tools](docs/en/TOOLS.md) · [2FA](docs/en/TWO_FACTOR.md) · [SSH and reverse shell](docs/en/SSH_REVERSE_SHELL.md) · [Report](docs/en/REPORT.md) · [Docker](docs/en/DOCKER.md) · [API](docs/en/API.md) · [Native app](docs/en/NATIVE_APP.md) · [Donate](docs/en/DONATE.md)
 
-## Por que existe
-Servidores de hospedagem (Apache/Nginx + PHP, aaPanel, cPanel…) são infectados por webshells, mineradores e túneis SSH reversos que antivírus de desktop não enxergam. O QuanticoShield junta, **numa só ferramenta**, a varredura de arquivos (ClamAV + YARA + heurísticas) e a auditoria do sistema (conexões, processos, SSH, persistência), com interface amigável e tudo em **um binário estático sem dependências**.
+## Why it exists
+Hosting servers (Apache/Nginx + PHP, aaPanel, cPanel…) get infected by webshells, miners and reverse SSH tunnels that desktop antivirus products do not see. QuanticoShield brings together, **in one tool**, file scanning (ClamAV + YARA + heuristics) and system auditing (connections, processes, SSH, persistence), with a friendly interface and everything in **a single static binary with no dependencies**.
 
-## Aplicativo
-`qbshield app` (ou o atalho/Launchpad) abre a janela do app; a proteção continua em segundo plano ao fechá-la e, ao reabrir, tudo continua de onde parou. Pacotes de app para **macOS** (`.dmg` → Aplicativos), **Windows** (`QuanticoShield.exe` + instalador sem administrador) e **Linux** (`install-app.sh`, sem sudo). Sons, animação 3D na análise e **Guardião de intrusos** em tempo real. Detalhes em [docs/APP.md](docs/APP.md) e [docs/GUARDIAO.md](docs/GUARDIAO.md).
+## Application
+`qbshield app` (or the shortcut/Launchpad) opens the app window; protection keeps running in the background when you close it and, when you reopen it, everything continues where it left off. App packages for **macOS** (`.dmg` → Applications), **Windows** (`QuanticoShield.exe` + installer without administrator) and **Linux** (`install-app.sh`, no sudo). Sounds, a 3D animation during the scan and a real-time **Intruder Guardian**. A colour-coded tray icon (green/yellow/red/grey) shows the protection status, and minimizing on Windows sends the window to the tray. Details in [docs/en/APP.md](docs/en/APP.md) and [docs/en/GUARDIAN.md](docs/en/GUARDIAN.md).
 
-## Capturas de tela
-Painel com janela arredondada, botão de ação redondo fixo na base, ilustrações animadas e a **Lupa de Espaço em bolhas**.
+## Screenshots
+Panel with a rounded window, a fixed round action button at the bottom, animated illustrations and the **bubble Space Lens**. (The interface text is in Portuguese.)
 
 <p align="center">
-  <img src="docs/img/ui-pastas-contaminadas.png" width="98%" alt="Pastas com vários itens contaminados">
+  <img src="docs/img/ui-pastas-contaminadas.png" width="98%" alt="Folders with several infected items">
 </p>
 <p align="center">
-  <img src="docs/img/ui-analise-ao-vivo.png" width="49%" alt="Análise Inteligente ao vivo com globo 3D">
-  <img src="docs/img/ui-analise.png" width="49%" alt="Resultado da Análise Inteligente">
-  <img src="docs/img/ui-analise-alerta.png" width="49%" alt="Alerta de ameaças">
+  <img src="docs/img/ui-analise-ao-vivo.png" width="49%" alt="Live Smart Scan with 3D globe">
+  <img src="docs/img/ui-analise.png" width="49%" alt="Smart Scan result">
+  <img src="docs/img/ui-analise-alerta.png" width="49%" alt="Threat alert">
 </p>
 <p align="center">
-  <img src="docs/img/ui-varredura.png" width="49%" alt="Varredura de malware">
-  <img src="docs/img/ui-auditoria.png" width="49%" alt="Auditoria do sistema">
+  <img src="docs/img/ui-varredura.png" width="49%" alt="Malware scan">
+  <img src="docs/img/ui-auditoria.png" width="49%" alt="System audit">
 </p>
 <p align="center">
-  <img src="docs/img/ui-rede.png" width="49%" alt="Rede e conexões">
-  <img src="docs/img/ui-quarentena.png" width="49%" alt="Quarentena criptografada">
+  <img src="docs/img/ui-rede.png" width="49%" alt="Network and connections">
+  <img src="docs/img/ui-quarentena.png" width="49%" alt="Encrypted quarantine">
 </p>
 <p align="center">
-  <img src="docs/img/ui-assistente.png" width="49%" alt="Assistente: saúde do sistema">
-  <img src="docs/img/ui-limpeza.png" width="49%" alt="Limpeza do sistema">
+  <img src="docs/img/ui-assistente.png" width="49%" alt="Assistant: system health">
+  <img src="docs/img/ui-limpeza.png" width="49%" alt="System cleanup">
 </p>
 <p align="center">
-  <img src="docs/img/ui-lupa.png" width="49%" alt="Lupa de espaço">
-  <img src="docs/img/ui-fundo-bau.png" width="49%" alt="Fundo do baú">
+  <img src="docs/img/ui-lupa.png" width="49%" alt="Space lens">
+  <img src="docs/img/ui-fundo-bau.png" width="49%" alt="Chest bottom">
 </p>
 <p align="center">
-  <img src="docs/img/ui-desinstalador.png" width="49%" alt="Desinstalador">
-  <img src="docs/img/ui-atualizador.png" width="49%" alt="Atualizador">
+  <img src="docs/img/ui-desinstalador.png" width="49%" alt="Uninstaller">
+  <img src="docs/img/ui-atualizador.png" width="49%" alt="Updater">
 </p>
 <p align="center">
-  <img src="docs/img/ui-extensoes.png" width="49%" alt="Extensões do navegador">
-  <img src="docs/img/ui-otimizacao.png" width="49%" alt="Otimização (inicialização)">
+  <img src="docs/img/ui-extensoes.png" width="49%" alt="Browser extensions">
+  <img src="docs/img/ui-otimizacao.png" width="49%" alt="Optimization (startup)">
 </p>
 <p align="center">
-  <img src="docs/img/ui-privacidade.png" width="49%" alt="Privacidade">
-  <img src="docs/img/ui-triturador.png" width="49%" alt="Triturador de arquivos">
+  <img src="docs/img/ui-privacidade.png" width="49%" alt="Privacy">
+  <img src="docs/img/ui-triturador.png" width="49%" alt="File shredder">
 </p>
 <p align="center">
-  <img src="docs/img/ui-configuracoes.png" width="49%" alt="Configurações e 2FA">
-  <img src="docs/img/ui-2fa-login.png" width="49%" alt="Login com dois fatores">
+  <img src="docs/img/ui-configuracoes.png" width="49%" alt="Settings and 2FA">
+  <img src="docs/img/ui-2fa-login.png" width="49%" alt="Two-factor login">
 </p>
-<p align="center"><img src="docs/img/ui-guardiao.png" width="70%" alt="Guardião de intrusos: alertas em tempo real"></p>
-<p align="center"><img src="docs/img/tui.png" width="48%" alt="Terminal (TUI)"> <img src="docs/img/tui-analise.png" width="48%" alt="Análise Inteligente no terminal"></p>
+<p align="center"><img src="docs/img/ui-guardiao.png" width="70%" alt="Intruder Guardian: real-time alerts"></p>
+<p align="center"><img src="docs/img/tui.png" width="48%" alt="Terminal (TUI)"> <img src="docs/img/tui-analise.png" width="48%" alt="Smart Scan in the terminal"></p>
 
-## Instalar (com serviço, tempo real e atualização automática)
-| Sistema | Como |
+## Install (with service, real time and automatic updates)
+| System | How |
 |---|---|
-| **Windows** | extraia o `.zip` → botão direito em `instalar-windows.bat` → *Executar*. (Para gerar um `Setup.exe` use `installers/qbshield.iss` no Inno Setup.) Instala em `Program Files\QBShield`, cria atalho no Menu Iniciar e registra o serviço. |
-| **macOS (app)** | abra o `.dmg`, arraste para Aplicativos e dê dois cliques em *Autorizar QuanticoShield.command* (ou veja o passo a passo em [docs/APP.md](docs/APP.md)). |
-| **macOS (serviço)** | extraia o `.tar.gz` → dois cliques em `install-macos.command` (pede a senha de administrador). |
-| **Windows (app, sem admin)** | extraia `...-windows-amd64.zip` (ou `-arm64` para PCs ARM, `-386` para 32 bits) → `Instalar-QuanticoShield.bat`. Antivírus padrão do Windows: veja [docs/WINDOWS.md](docs/WINDOWS.md). |
-| **Linux (app, sem sudo)** | extraia `QuanticoShield-<v>-linux-<arch>-app.tar.gz` → `./install-app.sh`. |
-| **Linux** | `sudo ./install-linux.sh`, ou `sudo dpkg -i qbshield_*_amd64.deb` (Debian/Ubuntu). |
-| **Docker** | `docker compose up -d` — veja [docs/DOCKER.md](docs/DOCKER.md). |
+| **Windows** | extract the `.zip` → right-click `instalar-windows.bat` → *Run*. (To build a `Setup.exe` use `installers/qbshield.iss` in Inno Setup.) Installs to `Program Files\QBShield`, creates a Start Menu shortcut and registers the service. |
+| **macOS (app)** | open the `.dmg`, drag to Applications and double-click *Autorizar QuanticoShield.command* (or follow the steps in [docs/en/APP.md](docs/en/APP.md)). |
+| **macOS (service)** | extract the `.tar.gz` → double-click `install-macos.command` (asks for the administrator password). |
+| **Windows (app, no admin)** | extract `...-windows-amd64.zip` (or `-arm64` for ARM PCs, `-386` for 32-bit) → `Instalar-QuanticoShield.bat`. Default antivirus on Windows: see [docs/en/WINDOWS.md](docs/en/WINDOWS.md). |
+| **Linux (app, no sudo)** | extract `QuanticoShield-<v>-linux-<arch>-app.tar.gz` → `./install-app.sh`. |
+| **Linux** | `sudo ./install-linux.sh`, or `sudo dpkg -i qbshield_*_amd64.deb` (Debian/Ubuntu). |
+| **Docker** | `docker compose up -d` — see [docs/en/DOCKER.md](docs/en/DOCKER.md). |
 
-O serviço mantém o **tempo real** ligado, atualiza as **bases a cada 6 h** e o **próprio programa a cada 24 h** (pelos Releases do GitHub, com SHA-256 verificado e assinatura Ed25519 opcional — [docs/ATUALIZACAO.md](docs/ATUALIZACAO.md)).
+The service keeps **real time** on, updates the **databases every 6 h** and **the program itself every 24 h** (from GitHub Releases, with SHA-256 verification and an optional Ed25519 signature — [docs/en/UPDATES.md](docs/en/UPDATES.md)).
 
-## Início rápido
+## Quick start
 ```bash
-# 1. baixar as bases de vírus (YARA, IPs maliciosos + ClamAV via freshclam oficial)
-qbshield update --freshclam      # (instale antes: brew install clamav / apt install clamav-freshclam)
+# 1. download the virus databases (YARA, malicious IPs + ClamAV via the official freshclam)
+qbshield update --freshclam      # (install first: brew install clamav / apt install clamav-freshclam)
 
-# 2. varredura
-qbshield scan --quick                     # pastas de risco
-qbshield scan --full                      # disco inteiro
-qbshield scan /www/wwwroot --quarantine   # isola malware confirmado
+# 2. scan
+qbshield scan --quick                     # risky folders
+qbshield scan --full                      # whole disk
+qbshield scan /www/wwwroot --quarantine   # isolates confirmed malware
 
-# 3. sistema: conexões, reverse shell, SSH, processos, persistência
+# 3. system: connections, reverse shell, SSH, processes, persistence
 sudo qbshield audit
 
 # 4. interfaces
 qbshield tui          # terminal
-qbshield ui           # painel web em http://127.0.0.1:8765 (link com token impresso no terminal)
+qbshield ui           # web panel at http://127.0.0.1:8765 (link with token printed in the terminal)
 
-# 5. como serviço (tempo real + agendador + painel)
+# 5. as a service (real time + scheduler + panel)
 sudo qbshield service install
 ```
-Instalação detalhada: [docs/INSTALACAO.md](docs/INSTALACAO.md). Códigos de saída: `0` limpo · `1` suspeito/aviso · `2` infectado/crítico · `3` erro.
+Detailed installation: [docs/en/INSTALL.md](docs/en/INSTALL.md). Exit codes: `0` clean · `1` suspicious/warning · `2` infected/critical · `3` error.
 
-## Recursos
+## Features
 | | |
 |---|---|
-| **4 modos de uso** | CLI para scripts/cron, TUI no terminal, painel web local e **janela de app** (`qbshield app`) |
-| **Assistente (sem IA)** | nota de saúde 0–100, recomendações priorizadas, comparação com a análise anterior e previsão de quando o disco enche — regras e estatística locais, nada sai da máquina |
-| **Ferramentas de manutenção** | lixo do sistema, anexos do Mail, lixeira, **lupa de espaço**, **fundo do baú**, **desinstalador** (com sobras no macOS), atualizador, extensões do navegador, otimização de inicialização, privacidade, **triturador** e manutenção — [docs/FERRAMENTAS.md](docs/FERRAMENTAS.md) |
-| **2FA (TOTP)** | Google/Microsoft Authenticator, Authy, 1Password…; códigos de recuperação; redefinição pelo terminal — [docs/DOIS_FATORES.md](docs/DOIS_FATORES.md) |
-| **Temas, ordenação e relatório** | seletor de cores 🎨 (verde, azul, roxo…), listas ordenáveis por tamanho/nome/data, tela *Sobre* e **relatório `.log`** do que foi localizado (`qbshield report`) — [docs/RELATORIO.md](docs/RELATORIO.md) |
-| **Guardião de intrusos** | alerta em tempo real de nova porta aberta, chave SSH/usuário novo, reverse shell, força bruta SSH, mudança em arquivos críticos e persistência — [docs/GUARDIAO.md](docs/GUARDIAO.md) |
-| **Análise ao vivo + sons** | varredura relâmpago, o que está sendo verificado agora, globo 3D e sons de cada ação (liga/desliga) |
-| **Instaladores + autoatualização** | Windows, macOS e Linux (`.deb`); tempo real e atualizações ligados por padrão |
-| **Motor de assinaturas** | ClamAV (`.cvd/.cld/.hdb/.hsb/.ndb`), YARA (subconjunto) e hashes MalwareBazaar |
-| **Auditoria de servidor** | rede, processos, **SSH/reverse SSH**, cron/systemd/launchd/registro, SUID, `hosts` |
-| **Quarentena segura** | AES-256-GCM, sem permissão de execução, restauração controlada |
-| **API + SDK** | REST sobre HTTPS (TLS 1.3 + token); SDKs Go e Python; OpenAPI |
-| **Docker** | imagem `scratch` não-root, compose, GitHub Actions (binários + GHCR) |
-| **Zero dependências** | só a biblioteca padrão do Go; sem CGO; binário estático |
-| **Multiplataforma** | linux (amd64/arm64/arm/386/riscv64), windows (amd64/386/arm64), macOS (amd64/arm64), freebsd, openbsd |
+| **4 ways to use it** | CLI for scripts/cron, terminal TUI, local web panel and **app window** (`qbshield app`) |
+| **Assistant (no AI)** | health score 0–100, prioritized recommendations, comparison with the previous analysis and a forecast of when the disk fills up — local rules and statistics, nothing leaves the machine |
+| **Maintenance tools** | system junk, Mail attachments, trash, **space lens**, **chest bottom**, **uninstaller** (with leftovers on macOS), updater, browser extensions, startup optimization, privacy, **shredder** and maintenance — [docs/en/TOOLS.md](docs/en/TOOLS.md) |
+| **2FA (TOTP)** | Google/Microsoft Authenticator, Authy, 1Password…; recovery codes; reset from the terminal — [docs/en/TWO_FACTOR.md](docs/en/TWO_FACTOR.md) |
+| **Themes, sorting and report** | colour picker 🎨 (green, blue, purple…), lists sortable by size/name/date, an *About* screen and a **`.log` report** of what was found (`qbshield report`) — [docs/en/REPORT.md](docs/en/REPORT.md) |
+| **Status tray icon** | green = protected · yellow = attention · red = pending threat · grey = stopped; on Windows, minimizing sends the app to the tray |
+| **Intruder Guardian** | real-time alerts for a new open port, new SSH key/user, reverse shell, SSH brute force, changes to critical files and persistence — [docs/en/GUARDIAN.md](docs/en/GUARDIAN.md) |
+| **Live analysis + sounds** | lightning scan, what is being checked right now, a 3D globe and sounds for each action (toggle) |
+| **Installers + self-update** | Windows, macOS and Linux (`.deb`); real time and updates on by default |
+| **Signature engine** | ClamAV (`.cvd/.cld/.hdb/.hsb/.ndb`), YARA (subset) and MalwareBazaar hashes |
+| **Server audit** | network, processes, **SSH/reverse SSH**, cron/systemd/launchd/registry, SUID, `hosts` |
+| **Safe quarantine** | AES-256-GCM, no execute permission, controlled restore |
+| **API + SDK** | REST over HTTPS (TLS 1.3 + token); Go and Python SDKs; OpenAPI |
+| **Docker** | non-root `scratch` image, compose, GitHub Actions (binaries + GHCR) |
+| **Zero dependencies** | Go standard library only; no CGO; static binary |
+| **Cross-platform** | linux (amd64/arm64/arm/386/riscv64), windows (amd64/386/arm64), macOS (amd64/arm64), freebsd, openbsd |
 
-<p align="center"><img src="docs/img/arquitetura.png" width="85%" alt="Arquitetura"></p>
+<p align="center"><img src="docs/img/arquitetura.png" width="85%" alt="Architecture"></p>
 
-## O que ele detecta
-**Arquivos** (nunca executa nada do que analisa)
-- Hashes MD5/SHA1/SHA256 e padrões de corpo do **ClamAV** (`.cvd`/`.cld`, com verificação do MD5 do cabeçalho).
-- **YARA** (subconjunto: strings texto/hex/regex, `nocase/wide/fullword`, `and/or/not`, `N of them`, `at/in`, `filesize`, `uintN`) com ~25 regras internas — webshells PHP/JSP/ASP, mineradores, reverse shells (bash/python/perl/PowerShell), downloaders, loaders — mais as regras da comunidade baixadas por `update`.
-- Heurísticas: PHP escondido em outra extensão, nomes típicos de webshell, PHP em pastas de upload/mídia/backups, PE empacotado, ELF em `/tmp`, `.htaccess` com auto-prepend.
-- Dentro de **zip, gz e tar** (2 níveis, limites anti-bomba) e lista de permissão para falsos positivos.
+## What it detects
+**Files** (it never executes anything it analyzes)
+- MD5/SHA1/SHA256 hashes and body patterns from **ClamAV** (`.cvd`/`.cld`, with header MD5 verification).
+- **YARA** (subset: text/hex/regex strings, `nocase/wide/fullword`, `and/or/not`, `N of them`, `at/in`, `filesize`, `uintN`) with ~25 built-in rules — PHP/JSP/ASP webshells, miners, reverse shells (bash/python/perl/PowerShell), downloaders, loaders — plus the community rules downloaded by `update`.
+- Heuristics: PHP hidden under another extension, typical webshell names, PHP in upload/media/backup folders, packed PE, ELF in `/tmp`, `.htaccess` with auto-prepend.
+- Inside **zip, gz and tar** (2 levels, anti-bomb limits) and an allow-list for false positives.
 
-**Sistema** (`net`, `proc`, `ssh`, `persist`, `audit`)
-- **Rede**: conexões por processo/usuário; shell/`nc`/`socat` conectando para fora (reverse shell); usuário web com conexão de saída; portas de mineração; IPs em listas de reputação; muitos acessos de um mesmo IP (Cloudflare não conta como flood); bancos/Docker/Redis expostos.
-- **SSH / reverse SSH**: túneis `ssh -R`/`autossh` ativos, `sshd_config` (root, senha, senha vazia, GatewayPorts, TcpForwarding), `authorized_keys` frouxas/recentes/com `command=` suspeito, força bruta e logins de IPs maliciosos. Veja [docs/SSH_E_REVERSE_SHELL.md](docs/SSH_E_REVERSE_SHELL.md).
-- **Processos**: executável em `/tmp`, binário apagado, mineradores, linhas de comando de reverse shell, usuário web com shell, navegador headless como root, CPU alta.
-- **Persistência**: cron, systemd, `rc.local`/profile, `ld.so.preload`, UID 0 extra, sudo sem senha p/ usuário web, SUID em pastas de dados; macOS LaunchAgents/Daemons; Windows Run/RunOnce, tarefas agendadas, Inicializar; `hosts` bloqueando antivírus.
+**System** (`net`, `proc`, `ssh`, `persist`, `audit`)
+- **Network**: connections per process/user; shell/`nc`/`socat` connecting outward (reverse shell); web user with an outbound connection; mining ports; IPs on reputation lists; many hits from one IP (Cloudflare does not count as flood); exposed databases/Docker/Redis.
+- **SSH / reverse SSH**: active `ssh -R`/`autossh` tunnels, `sshd_config` (root, password, empty password, GatewayPorts, TcpForwarding), loose/recent `authorized_keys` or ones with a suspicious `command=`, brute force and logins from malicious IPs. See [docs/en/SSH_REVERSE_SHELL.md](docs/en/SSH_REVERSE_SHELL.md).
+- **Processes**: executable in `/tmp`, deleted binary, miners, reverse-shell command lines, web user with a shell, headless browser as root, high CPU.
+- **Persistence**: cron, systemd, `rc.local`/profile, `ld.so.preload`, extra UID 0, passwordless sudo for the web user, SUID in data folders; macOS LaunchAgents/Daemons; Windows Run/RunOnce, scheduled tasks, Startup; `hosts` blocking antivirus.
 
-## Bases de vírus e licenças
-`qbshield sources` gera `sources.json` (editável). Padrão:
+## Virus databases and licenses
+`qbshield sources` generates `sources.json` (editable). Default:
 
-| Fonte | Conteúdo | Licença |
+| Source | Content | License |
 |---|---|---|
-| ClamAV `main.cvd`, `daily.cvd` | hashes e padrões | GPL-2.0 |
-| abuse.ch Feodo Tracker | IPs de botnet | CC0 |
-| abuse.ch MalwareBazaar | hashes SHA256 | CC0 — **chave gratuita** em `ABUSECH_AUTH_KEY` |
-| Emerging Threats, CINS | IPs comprometidos | conforme cada site |
+| ClamAV `main.cvd`, `daily.cvd` | hashes and patterns | GPL-2.0 |
+| abuse.ch Feodo Tracker | botnet IPs | CC0 |
+| abuse.ch MalwareBazaar | SHA256 hashes | CC0 — **free key** in `ABUSECH_AUTH_KEY` |
+| Emerging Threats, CINS | compromised IPs | per each site |
 | Neo23x0 signature-base | YARA | Detection Rule License 1.1 |
 | ReversingLabs, bartblaze | YARA | MIT |
 | Yara-Rules/rules | YARA | GPL-2.0 |
 
-**Nenhuma base vem embutida** (só as regras próprias): o `update` baixa direto das fontes oficiais, por HTTPS. A CDN do ClamAV só atende o `freshclam` (HTTP 403 para outros clientes), então use `qbshield update --freshclam`. Sem internet: `qbshield update --import arquivo.cvd`. Confira as licenças antes de redistribuir as bases. Dados em `/var/lib/qbshield` (root) ou `~/.config/qbshield` / `%AppData%\qbshield`; mude com `QBSHIELD_HOME`.
+**No database ships embedded** (only our own rules): `update` downloads straight from the official sources over HTTPS. ClamAV's CDN only serves `freshclam` (HTTP 403 for other clients), so use `qbshield update --freshclam`. Offline: `qbshield update --import file.cvd`. Check the licenses before redistributing the databases. Data lives in `/var/lib/qbshield` (root) or `~/.config/qbshield` / `%AppData%\qbshield`; change it with `QBSHIELD_HOME`.
 
-## Gerência remota, SDK e Docker
-**Acesso remoto** (desligado por padrão):
+## Remote management, SDK and Docker
+**Remote access** (off by default):
 ```bash
-qbshield daemon --remote 0.0.0.0:8766   # painel + API em HTTPS (TLS 1.3) com token próprio
-qbshield token                          # token da API  (token new = rotacionar)
-qbshield cert                           # fingerprint SHA-256 do certificado
+qbshield daemon --remote 0.0.0.0:8766   # panel + API over HTTPS (TLS 1.3) with its own token
+qbshield token                          # API token  (token new = rotate)
+qbshield cert                           # certificate SHA-256 fingerprint
 ```
-Bloqueio após tentativas inválidas, filtro de IP (`remote_allow_cidrs`) e token separado do painel local. Detalhes: [docs/API.md](docs/API.md) · [docs/openapi.yaml](docs/openapi.yaml).
+Lockout after invalid attempts, IP filter (`remote_allow_cidrs`) and a token separate from the local panel. Details: [docs/en/API.md](docs/en/API.md) · [docs/openapi.yaml](docs/openapi.yaml).
 
-**SDK Go**
+**Go SDK**
 ```go
-c, _ := client.New("https://servidor:8766", token, client.WithFingerprint(fp))
+c, _ := client.New("https://server:8766", token, client.WithFingerprint(fp))
 id, _ := c.StartScan(ctx, "quick", nil)
 snap, _ := c.WaitScan(ctx, id, 2*time.Second)
 ```
-**SDK Python**
+**Python SDK**
 ```python
 from qbshield import QBShield
-qb = QBShield("https://servidor:8766", token, fingerprint=fp)
+qb = QBShield("https://server:8766", token, fingerprint=fp)
 for f in qb.audit(): print(f["sev"], f["title"])
 ```
 **Docker**
@@ -191,51 +194,51 @@ for f in qb.audit(): print(f["sev"], f["title"])
 docker compose up -d
 docker compose exec qbshield /qbshield token
 ```
-Veja [docs/DOCKER.md](docs/DOCKER.md). **GitHub Actions**: CI em Linux/macOS/Windows e release com binários + imagem no GHCR ao criar uma tag `v*`.
+See [docs/en/DOCKER.md](docs/en/DOCKER.md). **GitHub Actions**: CI on Linux/macOS/Windows and a release with binaries + an image on GHCR when you create a `v*` tag.
 
-## Segurança do próprio QuanticoShield
-- Painel local **somente em 127.0.0.1**; o acesso remoto é um listener separado, opt-in, só HTTPS. Token de 256 bits (arquivo `0600`), cookie `HttpOnly/SameSite=Strict`, checagem de `Host` (anti DNS-rebinding) e `Origin` (anti-CSRF), CSP estrita sem scripts/estilos inline.
-- O cliente nunca envia caminhos para isolar/restaurar — só IDs validados ou o índice de uma detecção.
-- **Quarentena criptografada** (AES-256-GCM), restauração sem sobrescrever e com detecção de adulteração. **Nada é apagado automaticamente.**
-- Atualizador: só HTTPS (TLS ≥ 1.2), sem redirecionar para HTTP, limites de tamanho, validação (MD5 do CVD, regras YARA, HTML rejeitado), gravação atômica confinada a `sigs/`.
-- **2FA opcional** no painel (TOTP, anti-replay, bloqueio por tentativas); **ações destrutivas das ferramentas só no painel local** — a API remota é somente leitura para elas; apagar/mover usa índices da última análise, nunca caminhos do cliente; arquivos pessoais vão para a **lixeira**.
-- Autoatualização: HTTPS só para hosts do GitHub, SHA-256 obrigatório, assinatura Ed25519 opcional, sem downgrade.
-- Serviço Linux com `NoNewPrivileges`, `ProtectSystem`, `ProtectHome=read-only`.
-- Zero dependências de terceiros. Política de divulgação: [SECURITY.md](SECURITY.md).
+## Security of QuanticoShield itself
+- Local panel **only on 127.0.0.1**; remote access is a separate, opt-in, HTTPS-only listener. 256-bit token (`0600` file), `HttpOnly/SameSite=Strict` cookie, `Host` check (anti DNS-rebinding) and `Origin` check (anti-CSRF), strict CSP with no inline scripts/styles.
+- The client never sends paths to quarantine/restore — only validated IDs or a detection's index.
+- **Encrypted quarantine** (AES-256-GCM), restore without overwriting and with tamper detection. **Nothing is deleted automatically.**
+- Updater: HTTPS only (TLS ≥ 1.2), no redirects to HTTP, size limits, validation (CVD MD5, YARA rules, HTML rejected), atomic writes confined to `sigs/`.
+- **Optional 2FA** on the panel (TOTP, anti-replay, lockout); **destructive tool actions only in the local panel** — the remote API is read-only for them; delete/move uses indexes from the last analysis, never client paths; personal files go to the **trash**.
+- Self-update: HTTPS to GitHub hosts only, mandatory SHA-256, optional Ed25519 signature, no downgrade.
+- Linux service with `NoNewPrivileges`, `ProtectSystem`, `ProtectHome=read-only`.
+- Zero third-party dependencies. Disclosure policy: [SECURITY.md](SECURITY.md).
 
-## Compilar
+## Build
 ```bash
-make test        # go vet + testes
-make build       # binário local
-./build.sh       # todos os sistemas em dist/ (tar.gz/zip + SHA256SUMS)
+make test        # go vet + tests
+make build       # local binary
+./build.sh       # every system into dist/ (tar.gz/zip + SHA256SUMS)
 ```
-Requer Go 1.22+.
+Requires Go 1.22+.
 
-## Limitações (leia)
-- **Triturador**: em SSD, APFS, Btrfs e discos com cópia-na-escrita a sobrescrita não garante apagar fisicamente; use criptografia de disco.
-- **Desinstalador**: remoção completa (com sobras) no macOS e apt/snap/flatpak no Linux; no Windows mostra o comando oficial do desinstalador.
-- **Janela de app**: usa Chrome/Edge/Brave/Chromium em modo aplicativo; não é um app nativo empacotado (veja [docs/APP_NATIVO.md](docs/APP_NATIVO.md)).
-- **Não substitui** um antivírus comercial com driver de kernel: o tempo real é por varredura periódica das pastas configuradas, não intercepta a abertura do arquivo.
-- ClamAV: suportados hash (`.hdb/.hsb`) e corpo com curingas (`??`, `*`, `{n}`, `{n-m}`); **não** suportados `.mdb/.msb`, alternâncias/nibbles, `.ldb` e `.cdb`. A assinatura digital (DSA) do CVD não é verificada, só o MD5 do cabeçalho.
-- YARA: subconjunto; regras com `import`, `for`, `xor`/`base64`, módulos são contadas e ignoradas.
-- Sem desempacotar rar/7z/dmg; sem análise dinâmica/sandbox.
-- Windows/macOS/BSD: binários compilados mas com testes de execução principalmente em Linux; rede/processos usam `netstat`/`tasklist`/`lsof`/`ps`. Serviço no Windows é tarefa agendada.
-- Use junto com atualizações, firewall, backups e menor privilégio.
+## Limitations (please read)
+- **Shredder**: on SSD, APFS, Btrfs and copy-on-write disks, overwriting does not guarantee physical erasure; use disk encryption.
+- **Uninstaller**: full removal (with leftovers) on macOS and apt/snap/flatpak on Linux; on Windows it shows the official uninstaller command.
+- **App window**: uses Chrome/Edge/Brave/Chromium in app mode; it is not a packaged native app (see [docs/en/NATIVE_APP.md](docs/en/NATIVE_APP.md)).
+- **Not a replacement** for a commercial antivirus with a kernel driver: real time is periodic scanning of the configured folders; it does not intercept file opens.
+- ClamAV: hash (`.hdb/.hsb`) and body signatures with wildcards (`??`, `*`, `{n}`, `{n-m}`) are supported; `.mdb/.msb`, alternations/nibbles, `.ldb` and `.cdb` are **not**. The CVD's digital signature (DSA) is not verified, only the header MD5.
+- YARA: subset; rules with `import`, `for`, `xor`/`base64`, modules are counted and ignored.
+- No unpacking of rar/7z/dmg; no dynamic analysis/sandbox.
+- Windows/macOS/BSD: binaries are compiled but execution tests are mainly on Linux; network/processes use `netstat`/`tasklist`/`lsof`/`ps`. The Windows service is a scheduled task.
+- Use alongside updates, a firewall, backups and least privilege.
 
-## Contribuir
-Veja [CONTRIBUTING.md](CONTRIBUTING.md). Relatos de falsos positivos (com o hash, nunca o arquivo malicioso) ajudam muito.
+## Contributing
+See [CONTRIBUTING.md](CONTRIBUTING.md). Reports of false positives (with the hash, never the malicious file) help a lot.
 
-## Apoie o projeto (Pix)
-O QuanticoShield é feito por um desenvolvedor independente. Se ele te ajudou, considere doar via **Pix** — qualquer valor é bem-vindo:
+## Support the project (Pix)
+QuanticoShield is made by an independent developer. If it helped you, consider donating via **Pix** (Brazil's instant-payment system; it needs a Brazilian bank account) — any amount is welcome:
 
-<p align="center"><img src="docs/img/pix-qr.png" width="260" alt="QR Code Pix"></p>
+<p align="center"><img src="docs/img/pix-qr.png" width="260" alt="Pix QR code"></p>
 
-- **Chave Pix (e-mail):** `rodolfogustavobranda@outlook.com`
-- **Pix copia e cola:**
+- **Pix key (e-mail):** `rodolfogustavobranda@outlook.com`
+- **Pix copy-and-paste:**
 ```
 00020101021126540014br.gov.bcb.pix0132rodolfogustavobranda@outlook.com5204000053039865802BR5911QUANTICOBIT6007LIMEIRA62070503***63040048
 ```
-Mais detalhes em [docs/DOACAO.md](docs/DOACAO.md). Obrigado! 💜
+More details in [docs/en/DONATE.md](docs/en/DONATE.md). Thank you! 💜
 
-## Licença
-Código do QuanticoShield © [QuanticoBit](https://www.quanticobit.com) — Rodolfo Brandão. Gratuito, sob a **licença MIT** (veja [`LICENSE`](LICENSE)): use, copie, modifique e distribua à vontade, mantendo o aviso de autoria. As bases de terceiros mantêm as licenças de cada fonte.
+## License
+QuanticoShield code © [QuanticoBit](https://www.quanticobit.com) — Rodolfo Brandão. Free, under the **MIT license** (see [`LICENSE`](LICENSE)): use, copy, modify and distribute freely, keeping the authorship notice. Third-party databases keep each source's license.

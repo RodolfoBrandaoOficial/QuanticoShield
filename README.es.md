@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/img/banner.png" alt="QuanticoShield — por QuanticoBit" width="100%"></p>
 
-<p align="center">🌐 <a href="README.md">Português</a> · <a href="README.en.md">English</a> · <b>Español</b></p>
+<p align="center">🌐 <a href="README.pt.md">Português</a> · <a href="README.md">English</a> · <b>Español</b></p>
 
 <p align="center">
   <b>Antivirus, auditor de servidores y monitor de SSH / reverse shell en Go puro.</b><br>
