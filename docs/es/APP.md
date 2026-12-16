@@ -46,7 +46,7 @@
 La `.app` incluye los binarios Intel y Apple Silicon y elige el correcto. Para generarla tú mismo:
 
 ```bash
-installers/make-macos-app.sh 1.5.3 ruta/qbshield-amd64 ruta/qbshield-arm64 salida/
+installers/make-macos-app.sh 1.6.2 ruta/qbshield-amd64 ruta/qbshield-arm64 salida/
 # en macOS también crea el .dmg real (hdiutil) y firma de forma ad-hoc
 ```
 

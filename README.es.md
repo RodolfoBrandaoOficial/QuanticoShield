@@ -41,6 +41,16 @@ Los servidores de alojamiento (Apache/Nginx + PHP, aaPanel, cPanel…) se infect
 Panel con ventana redondeada, botón de acción redondo fijo en la base, ilustraciones animadas y la **Lupa de espacio en burbujas**. (El texto de la interfaz está en portugués.)
 
 <p align="center">
+  <img src="docs/img/ui-bandeja.png" width="36%" alt="Panel rápido de la bandeja">
+</p>
+
+<p align="center">
+  <img src="docs/img/ui-desempenho.png" width="32%" alt="Resumen de rendimiento">
+  <img src="docs/img/ui-memoria.png" width="32%" alt="Limpieza de memoria">
+  <img src="docs/img/ui-personalizar.png" width="32%" alt="Personalizar">
+</p>
+
+<p align="center">
   <img src="docs/img/ui-pastas-contaminadas.png" width="98%" alt="Carpetas con varios elementos infectados">
 </p>
 <p align="center">
@@ -126,6 +136,7 @@ Instalación detallada: [docs/es/INSTALL.md](docs/es/INSTALL.md). Códigos de sa
 | **Herramientas de mantenimiento** | basura del sistema, adjuntos de Mail, papelera, **lupa de espacio**, **fondo del baúl**, **desinstalador** (con restos en macOS), actualizador, extensiones del navegador, optimización de inicio, privacidad, **trituradora** y mantenimiento — [docs/es/TOOLS.md](docs/es/TOOLS.md) |
 | **2FA (TOTP)** | Google/Microsoft Authenticator, Authy, 1Password…; códigos de recuperación; restablecimiento desde el terminal — [docs/es/TWO_FACTOR.md](docs/es/TWO_FACTOR.md) |
 | **Temas, orden e informe** | selector de colores 🎨 (verde, azul, morado…), listas ordenables por tamaño/nombre/fecha, pantalla *Acerca de* e **informe `.log`** de lo localizado (`qbshield report`) — [docs/es/REPORT.md](docs/es/REPORT.md) |
+| **Rendimiento y salud** | memoria (limpieza normal y forzada), procesos, salud/ciclos de la batería, errores del sistema, tiempo encendido y pantalla Personalizar (menú, tarjetas de la bandeja, límites de alerta) — ver [docs/es/RENDIMIENTO.md](docs/es/RENDIMIENTO.md) |
 | **Icono de estado en la bandeja** | verde = protegido · amarillo = atención · rojo = amenaza pendiente · gris = detenido; en Windows, minimizar manda la app a la bandeja |
 | **Guardián de intrusos** | alerta en tiempo real de puerto nuevo abierto, clave SSH/usuario nuevo, reverse shell, fuerza bruta SSH, cambios en archivos críticos y persistencia — [docs/es/GUARDIAN.md](docs/es/GUARDIAN.md) |
 | **Análisis en vivo + sonidos** | análisis relámpago, qué se está verificando ahora, globo 3D y sonidos para cada acción (activables) |
@@ -161,6 +172,11 @@ Instalación detallada: [docs/es/INSTALL.md](docs/es/INSTALL.md). Códigos de sa
 | ClamAV `main.cvd`, `daily.cvd` | hashes y patrones | GPL-2.0 |
 | abuse.ch Feodo Tracker | IP de botnets | CC0 |
 | abuse.ch MalwareBazaar | hashes SHA256 | CC0 — **clave gratuita** en `ABUSECH_AUTH_KEY` |
+| abuse.ch SSLBL, ipsum, Binary Defense, blocklist.de, GreenSnow | listas de IPs maliciosas | feeds abiertos (GitHub raw / CDN) |
+| Neo23x0 signature-base IOCs | hashes SHA256/MD5 | DRL 1.1 |
+| elastic/protections-artifacts | YARA | Elastic License 2.0 (uso local) |
+
+ClamAV se descarga automáticamente con el `freshclam` oficial cuando está instalado (su red rechaza a otros clientes con HTTP 403). La clave gratuita de abuse.ch se guarda una vez con `qbshield update --set-key TU_CLAVE` (pídela en <https://auth.abuse.ch>). Las fuentes se editan en `sources.json` (`qbshield sources`); quien ya tiene un `sources.json` conserva su lista, así que bórralo para recibir los nuevos valores.
 | Emerging Threats, CINS | IP comprometidas | según cada sitio |
 | Neo23x0 signature-base | YARA | Detection Rule License 1.1 |
 | ReversingLabs, bartblaze | YARA | MIT |
@@ -233,10 +249,10 @@ QuanticoShield lo hace un desarrollador independiente. Si te ayudó, considera d
 
 <p align="center"><img src="docs/img/pix-qr.png" width="260" alt="Código QR Pix"></p>
 
-- **Clave Pix (e-mail):** `rodolfogustavobranda@outlook.com`
+- **Clave Pix (e-mail):** `rodolfogustavobrandao@outlook.com`
 - **Pix copia y pega:**
 ```
-00020101021126540014br.gov.bcb.pix0132rodolfogustavobranda@outlook.com5204000053039865802BR5911QUANTICOBIT6007LIMEIRA62070503***63040048
+00020126800014BR.GOV.BCB.PIX0133rodolfogustavobrandao@outlook.com0221Doacao QuanticoShield5204000053039865802BR5923RODOLFO GUSTAVO BRANDAO6009SAO PAULO622605224QaVO27lHzckJqSXBzmixf63041A5C
 ```
 Más detalles en [docs/es/DONATE.md](docs/es/DONATE.md). ¡Gracias! 💜
 

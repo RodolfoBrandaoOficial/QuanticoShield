@@ -5,7 +5,7 @@
 
 ## Linux / FreeBSD / OpenBSD
 ```bash
-tar xzf qbshield-1.5.3-linux-amd64.tar.gz && cd qbshield-1.5.3-linux-amd64
+tar xzf qbshield-1.6.2-linux-amd64.tar.gz && cd qbshield-1.6.2-linux-amd64
 sudo install -m 0755 qbshield /usr/local/bin/qbshield
 sudo qbshield update
 sudo qbshield service install      # systemd (Linux)
@@ -13,17 +13,17 @@ qbshield ui                        # panel web
 ```
 ## macOS
 ```bash
-tar xzf qbshield-1.5.3-darwin-arm64.tar.gz
+tar xzf qbshield-1.6.2-darwin-arm64.tar.gz
 sudo install -m 0755 qbshield-*/qbshield /usr/local/bin/qbshield
 # el binario no está notarizado: la primera vez, clic derecho > Abrir, o: xattr -d com.apple.quarantine /usr/local/bin/qbshield
 sudo qbshield service install      # launchd
 ```
 ## Windows (PowerShell como administrador)
 ```powershell
-Expand-Archive qbshield-1.5.3-windows-amd64.zip .
-.\qbshield-1.5.3-windows-amd64\qbshield.exe update
-.\qbshield-1.5.3-windows-amd64\qbshield.exe service install   # tarea programada al iniciar
-.\qbshield-1.5.3-windows-amd64\qbshield.exe ui
+Expand-Archive qbshield-1.6.2-windows-amd64.zip .
+.\qbshield-1.6.2-windows-amd64\qbshield.exe update
+.\qbshield-1.6.2-windows-amd64\qbshield.exe service install   # tarea programada al iniciar
+.\qbshield-1.6.2-windows-amd64\qbshield.exe ui
 ```
 SmartScreen/Defender puede avisar porque el binario no tiene certificado de firma de código.
 

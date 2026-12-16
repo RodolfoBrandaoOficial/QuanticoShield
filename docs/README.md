@@ -7,6 +7,8 @@
 | --- | --- | --- | --- |
 | Instalação · Installation · Instalación | [INSTALL](en/INSTALL.md) | [INSTALACAO](INSTALACAO.md) | [INSTALL](es/INSTALL.md) |
 | Aplicativo, bandeja, macOS/Windows/Linux · App, tray | [APP](en/APP.md) | [APP](APP.md) | [APP](es/APP.md) |
+| Tray quick panel · Painel rápido · Panel rápido | [TRAY](en/TRAY.md) | [BANDEJA](BANDEJA.md) | [TRAY](es/TRAY.md) |
+| Performance & health · Desempenho e saúde · Rendimiento y salud | [PERFORMANCE](en/PERFORMANCE.md) | [DESEMPENHO](DESEMPENHO.md) | [RENDIMIENTO](es/RENDIMIENTO.md) |
 | Windows (antivírus padrão, bandeja) · Windows | [WINDOWS](en/WINDOWS.md) | [WINDOWS](WINDOWS.md) | [WINDOWS](es/WINDOWS.md) |
 | Guardião de intrusos · Intruder Guardian · Guardián | [GUARDIAN](en/GUARDIAN.md) | [GUARDIAO](GUARDIAO.md) | [GUARDIAN](es/GUARDIAN.md) |
 | Atualização automática · Updates · Actualización | [UPDATES](en/UPDATES.md) | [ATUALIZACAO](ATUALIZACAO.md) | [UPDATES](es/UPDATES.md) |

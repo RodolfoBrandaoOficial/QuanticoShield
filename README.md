@@ -41,6 +41,16 @@ Hosting servers (Apache/Nginx + PHP, aaPanel, cPanel…) get infected by webshel
 Panel with a rounded window, a fixed round action button at the bottom, animated illustrations and the **bubble Space Lens**. (The interface text is in Portuguese.)
 
 <p align="center">
+  <img src="docs/img/ui-bandeja.png" width="36%" alt="Tray quick panel">
+</p>
+
+<p align="center">
+  <img src="docs/img/ui-desempenho.png" width="32%" alt="Performance overview">
+  <img src="docs/img/ui-memoria.png" width="32%" alt="Memory clean">
+  <img src="docs/img/ui-personalizar.png" width="32%" alt="Customize">
+</p>
+
+<p align="center">
   <img src="docs/img/ui-pastas-contaminadas.png" width="98%" alt="Folders with several infected items">
 </p>
 <p align="center">
@@ -126,6 +136,7 @@ Detailed installation: [docs/en/INSTALL.md](docs/en/INSTALL.md). Exit codes: `0`
 | **Maintenance tools** | system junk, Mail attachments, trash, **space lens**, **chest bottom**, **uninstaller** (with leftovers on macOS), updater, browser extensions, startup optimization, privacy, **shredder** and maintenance — [docs/en/TOOLS.md](docs/en/TOOLS.md) |
 | **2FA (TOTP)** | Google/Microsoft Authenticator, Authy, 1Password…; recovery codes; reset from the terminal — [docs/en/TWO_FACTOR.md](docs/en/TWO_FACTOR.md) |
 | **Themes, sorting and report** | colour picker 🎨 (green, blue, purple…), lists sortable by size/name/date, an *About* screen and a **`.log` report** of what was found (`qbshield report`) — [docs/en/REPORT.md](docs/en/REPORT.md) |
+| **Performance & health** | memory (normal and forced clean), processes, battery health/cycles, system errors, uptime, and a Customize screen for the sidebar, tray cards and alert thresholds — see [docs/en/PERFORMANCE.md](docs/en/PERFORMANCE.md) |
 | **Status tray icon** | green = protected · yellow = attention · red = pending threat · grey = stopped; on Windows, minimizing sends the app to the tray |
 | **Intruder Guardian** | real-time alerts for a new open port, new SSH key/user, reverse shell, SSH brute force, changes to critical files and persistence — [docs/en/GUARDIAN.md](docs/en/GUARDIAN.md) |
 | **Live analysis + sounds** | lightning scan, what is being checked right now, a 3D globe and sounds for each action (toggle) |
@@ -161,6 +172,11 @@ Detailed installation: [docs/en/INSTALL.md](docs/en/INSTALL.md). Exit codes: `0`
 | ClamAV `main.cvd`, `daily.cvd` | hashes and patterns | GPL-2.0 |
 | abuse.ch Feodo Tracker | botnet IPs | CC0 |
 | abuse.ch MalwareBazaar | SHA256 hashes | CC0 — **free key** in `ABUSECH_AUTH_KEY` |
+| abuse.ch SSLBL, ipsum, Binary Defense, blocklist.de, GreenSnow | malicious IP lists | open feeds (GitHub raw / CDNs) |
+| Neo23x0 signature-base IOCs | SHA256/MD5 hashes | DRL 1.1 |
+| elastic/protections-artifacts | YARA | Elastic License 2.0 (local use) |
+
+ClamAV is downloaded through the official `freshclam` automatically when it is installed (its network refuses other clients with HTTP 403). The free abuse.ch key can be saved once with `qbshield update --set-key YOUR_KEY` (get it at <https://auth.abuse.ch>). Sources are editable in `sources.json` (`qbshield sources`); existing `sources.json` files keep their list, so delete it to receive the new defaults.
 | Emerging Threats, CINS | compromised IPs | per each site |
 | Neo23x0 signature-base | YARA | Detection Rule License 1.1 |
 | ReversingLabs, bartblaze | YARA | MIT |
@@ -233,7 +249,7 @@ QuanticoShield is made by an independent developer. If it helped you, consider d
 
 <p align="center"><img src="docs/img/pix-qr.png" width="260" alt="Pix QR code"></p>
 
-- **Pix key (e-mail):** `rodolfogustavobranda@outlook.com`
+- **Pix key (e-mail):** `rodolfogustavobrandao@outlook.com`
 - **Pix copy-and-paste:**
 ```
 00020126800014BR.GOV.BCB.PIX0133rodolfogustavobrandao@outlook.com0221Doacao QuanticoShield5204000053039865802BR5923RODOLFO GUSTAVO BRANDAO6009SAO PAULO622605224QaVO27lHzckJqSXBzmixf63041A5C

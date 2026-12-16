@@ -39,6 +39,16 @@ Servidores de hospedagem (Apache/Nginx + PHP, aaPanel, cPanel…) são infectado
 Painel com janela arredondada, botão de ação redondo fixo na base, ilustrações animadas e a **Lupa de Espaço em bolhas**.
 
 <p align="center">
+  <img src="docs/img/ui-bandeja.png" width="36%" alt="Painel rápido da bandeja">
+</p>
+
+<p align="center">
+  <img src="docs/img/ui-desempenho.png" width="32%" alt="Visão geral de desempenho">
+  <img src="docs/img/ui-memoria.png" width="32%" alt="Limpeza de memória">
+  <img src="docs/img/ui-personalizar.png" width="32%" alt="Personalizar">
+</p>
+
+<p align="center">
   <img src="docs/img/ui-pastas-contaminadas.png" width="98%" alt="Pastas com vários itens contaminados">
 </p>
 <p align="center">
@@ -124,6 +134,7 @@ Instalação detalhada: [docs/INSTALACAO.md](docs/INSTALACAO.md). Códigos de sa
 | **Ferramentas de manutenção** | lixo do sistema, anexos do Mail, lixeira, **lupa de espaço**, **fundo do baú**, **desinstalador** (com sobras no macOS), atualizador, extensões do navegador, otimização de inicialização, privacidade, **triturador** e manutenção — [docs/FERRAMENTAS.md](docs/FERRAMENTAS.md) |
 | **2FA (TOTP)** | Google/Microsoft Authenticator, Authy, 1Password…; códigos de recuperação; redefinição pelo terminal — [docs/DOIS_FATORES.md](docs/DOIS_FATORES.md) |
 | **Temas, ordenação e relatório** | seletor de cores 🎨 (verde, azul, roxo…), listas ordenáveis por tamanho/nome/data, tela *Sobre* e **relatório `.log`** do que foi localizado (`qbshield report`) — [docs/RELATORIO.md](docs/RELATORIO.md) |
+| **Desempenho e saúde** | memória (limpeza normal e forçada), processos, saúde/ciclos da bateria, erros do sistema, tempo ligado e tela Personalizar (menu, cartões da bandeja, limites de alerta) — veja [docs/DESEMPENHO.md](docs/DESEMPENHO.md) |
 | **Guardião de intrusos** | alerta em tempo real de nova porta aberta, chave SSH/usuário novo, reverse shell, força bruta SSH, mudança em arquivos críticos e persistência — [docs/GUARDIAO.md](docs/GUARDIAO.md) |
 | **Análise ao vivo + sons** | varredura relâmpago, o que está sendo verificado agora, globo 3D e sons de cada ação (liga/desliga) |
 | **Instaladores + autoatualização** | Windows, macOS e Linux (`.deb`); tempo real e atualizações ligados por padrão |
@@ -158,6 +169,11 @@ Instalação detalhada: [docs/INSTALACAO.md](docs/INSTALACAO.md). Códigos de sa
 | ClamAV `main.cvd`, `daily.cvd` | hashes e padrões | GPL-2.0 |
 | abuse.ch Feodo Tracker | IPs de botnet | CC0 |
 | abuse.ch MalwareBazaar | hashes SHA256 | CC0 — **chave gratuita** em `ABUSECH_AUTH_KEY` |
+| abuse.ch SSLBL, ipsum, Binary Defense, blocklist.de, GreenSnow | listas de IPs maliciosos | feeds abertos (GitHub raw / CDNs) |
+| Neo23x0 signature-base IOCs | hashes SHA256/MD5 | DRL 1.1 |
+| elastic/protections-artifacts | YARA | Elastic License 2.0 (uso local) |
+
+O ClamAV é baixado automaticamente pelo `freshclam` oficial quando ele está instalado (a rede do ClamAV recusa outros clientes com HTTP 403). A chave gratuita do abuse.ch pode ser guardada uma vez com `qbshield update --set-key SUA_CHAVE` (peça em <https://auth.abuse.ch>). As fontes são editáveis em `sources.json` (`qbshield sources`); quem já tem um `sources.json` mantém a lista antiga, então apague-o para receber os novos padrões.
 | Emerging Threats, CINS | IPs comprometidos | conforme cada site |
 | Neo23x0 signature-base | YARA | Detection Rule License 1.1 |
 | ReversingLabs, bartblaze | YARA | MIT |
@@ -230,10 +246,10 @@ O QuanticoShield é feito por um desenvolvedor independente. Se ele te ajudou, c
 
 <p align="center"><img src="docs/img/pix-qr.png" width="260" alt="QR Code Pix"></p>
 
-- **Chave Pix (e-mail):** `rodolfogustavobranda@outlook.com`
+- **Chave Pix (e-mail):** `rodolfogustavobrandao@outlook.com`
 - **Pix copia e cola:**
 ```
-00020101021126540014br.gov.bcb.pix0132rodolfogustavobranda@outlook.com5204000053039865802BR5911QUANTICOBIT6007LIMEIRA62070503***63040048
+00020126800014BR.GOV.BCB.PIX0133rodolfogustavobrandao@outlook.com0221Doacao QuanticoShield5204000053039865802BR5923RODOLFO GUSTAVO BRANDAO6009SAO PAULO622605224QaVO27lHzckJqSXBzmixf63041A5C
 ```
 Mais detalhes em [docs/DOACAO.md](docs/DOACAO.md). Obrigado! 💜
 

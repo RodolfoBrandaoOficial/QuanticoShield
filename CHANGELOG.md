@@ -1,5 +1,29 @@
 # Changelog
 
+## 1.6.2
+- **Pix atualizado:** a chave Pix passou a ser `rodolfogustavobrandao@outlook.com` (com "o" no final), com o novo "copia e cola" (nome RODOLFO GUSTAVO BRANDAO, São Paulo) e o QR Code regenerado e conferido. Atualizado no README (EN/PT/ES), docs de doação, site, tela Sobre e SECURITY.md.
+
+## 1.6.1
+- **Atualização das bases mais inteligente:** se o `freshclam` oficial estiver instalado, `qbshield update` (e o serviço) já baixam o ClamAV por ele; se não estiver, o ClamAV aparece como aviso com o comando de instalação, não mais como erro HTTP 403.
+- **Chave do abuse.ch:** `qbshield update --set-key SUA_CHAVE` guarda a chave (arquivo 0600) para o serviço e o app, sem precisar de variável de ambiente.
+- **Mais fontes:** IPs (abuse.ch SSLBL, ipsum, Binary Defense, blocklist.de, GreenSnow), hashes (IOCs do signature-base) e regras YARA (elastic/protections-artifacts). Quem já tem `sources.json` mantém a lista; apague-o para receber os padrões novos.
+
+## 1.6.0
+- **Novo departamento "Desempenho e saúde"** no menu lateral, cada coisa na sua tela:
+  - **Visão geral:** processador (+ carga e temperatura), memória, disco, bateria, rede, tempo ligado, sugestões e os 5 programas que mais consomem.
+  - **Memória:** barras de uso/cache/livre/swap, **Limpar memória** e **Limpeza forçada** (mais funda: cache completo, páginas modificadas e swap). Mostra antes/depois, o que foi feito passo a passo e quais programas mais seguram memória, com "Fechar" opcional. Nenhum programa é fechado sozinho.
+  - **Processos:** lista filtrável, por memória ou processador; "Encerrar" com confirmação (e oferta de forçar); processos do sistema, da sessão e o próprio QuanticoShield são protegidos.
+  - **Bateria e energia:** carga, saúde (% da capacidade original), ciclos, temperatura, tempo restante e dicas.
+  - **Erros e eventos:** erros, falhas e travamentos recentes do sistema (journal/syslog, relatórios de falha do macOS, Visualizador de Eventos do Windows), só leitura.
+- **Personalizar:** escolha quais telas aparecem no menu, quais cartões aparecem no painel rápido da bandeja (e em que ordem) e os limites de alerta (disco, memória, bateria, temperatura, dias ligado, atualização do painel). Botão "Restaurar padrão".
+- **Terminal:** `qbshield mem`, `mem clean [--forced]`, `top [--cpu] [-n]`, `battery`, `events`.
+- **Bandeja:** "Limpar memória" no menu (Windows, macOS e Linux via painel) e botão "Limpar" no cartão de memória do painel rápido.
+- Testes novos para preferências, APIs de desempenho, recusa de encerrar processos protegidos e para o painel rápido seguir as preferências.
+
+## 1.5.4
+- **Painel rápido da bandeja** (estilo CleanMyMac): um clique no ícone abre uma janelinha com a saúde do computador (Boa / Atenção / Crítica), disco, memória, bateria, CPU (+ temperatura no Linux), velocidade da rede, chave do tempo real e a **Recomendação de Hoje**, com botões que abrem a janela principal direto na página certa. Windows: clique esquerdo no ícone; macOS: popover preso ao ícone da barra de menus (clique direito = menu); Linux: `qbshield app --popover` (e item "Painel rápido" no atalho). Novo `/api/health`. Guia: [docs/BANDEJA.md](docs/BANDEJA.md) (+ EN/ES).
+- Janela principal aceita `?page=` para abrir numa tela específica.
+
 ## 1.5.3
 - **Endereço do GitHub corrigido em todo o projeto:** o usuário é `RodolfoBrandaoOficial` (com dois "o") e o repositório é `QuanticoShield`: <https://github.com/RodolfoBrandaoOficial/QuanticoShield>. O nome do usuário errado (`RodolfoBrandaOficial`) aparecia na tela Sobre, no relatório `.log`, no `LICENSE`, no cabeçalho dos arquivos e na documentação; tudo foi corrigido.
 - A atualização automática também migra configs que apontavam para `RodolfoBrandaoOficial/qbshield` (nome de repositório errado) para o repositório oficial.
