@@ -2,7 +2,7 @@
 # QuanticoBit.com — feito por Rodolfo Brandão (RodolfoBrandaoOficial) · disponibilizado gratuitamente
 # Compila o QuanticoShield para todos os sistemas. Só precisa do Go (1.22+); sem CGO e sem dependências externas.
 set -euo pipefail
-VERSION="${VERSION:-1.5.3}"
+VERSION="${VERSION:-1.6.2}"
 cd "$(dirname "$0")"
 rm -rf dist && mkdir -p dist/bin
 LDFLAGS="-s -w -X quanticobit.com/qbshield/internal/core.Version=${VERSION}"
@@ -28,7 +28,7 @@ for t in $TARGETS; do
     cp "${dir}/qbshield" "$d/opt/qbshield/qbshield"; chmod 0755 "$d/opt/qbshield/qbshield"; ln -sf /opt/qbshield/qbshield "$d/usr/local/bin/qbshield"; ln -sf /opt/qbshield/qbshield "$d/usr/local/bin/quanticoshield"
     mkdir -p "$d/usr/share/applications" "$d/usr/share/icons/hicolor/256x256/apps"
     cp installers/macos/QBShield.png "$d/usr/share/icons/hicolor/256x256/apps/qbshield.png"
-    printf '[Desktop Entry]\nType=Application\nName=QuanticoShield\nComment=Antivirus e auditoria - QuanticoBit.com\nExec=/opt/qbshield/qbshield app\nIcon=qbshield\nTerminal=false\nCategories=Utility;Security;\nStartupWMClass=QuanticoShield\n' > "$d/usr/share/applications/qbshield.desktop"
+    printf '[Desktop Entry]\nType=Application\nName=QuanticoShield\nComment=Antivirus e auditoria - QuanticoBit.com\nExec=/opt/qbshield/qbshield app\nIcon=qbshield\nTerminal=false\nCategories=Utility;Security;\nStartupWMClass=QuanticoShield\nActions=Painel;\n\n[Desktop Action Painel]\nName=Painel rápido (saúde do computador)\nExec=/opt/qbshield/qbshield app --no-tray --popover\n' > "$d/usr/share/applications/qbshield.desktop"
     printf 'Package: qbshield\nVersion: %s\nSection: utils\nPriority: optional\nArchitecture: %s\nMaintainer: QuanticoBit <contato@quanticobit.com>\nHomepage: https://quanticobit.com\nDescription: QuanticoShield - antivirus, monitor de rede/SSH e auditoria\n Feito por Rodolfo Brandao (QuanticoBit.com). Gratuito.\n' "$VERSION" "$arch" > "$d/DEBIAN/control"
     printf '#!/bin/sh\nset -e\n/opt/qbshield/qbshield service install || true\n' > "$d/DEBIAN/postinst"
     printf '#!/bin/sh\n[ "$1" = remove ] && /opt/qbshield/qbshield service uninstall || true\n' > "$d/DEBIAN/prerm"

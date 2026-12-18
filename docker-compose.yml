@@ -1,0 +1,27 @@
+# QuanticoBit.com — feito por Rodolfo Brandão (RodolfoBrandaoOficial) · disponibilizado gratuitamente
+# docker compose up -d
+# Token da API:     docker compose exec qbshield /qbshield token
+# Fingerprint TLS:  docker compose exec qbshield /qbshield cert
+services:
+  qbshield:
+    build: .
+    image: ghcr.io/rodolfobrandaooficial/quanticoshield:latest   # troque pelo seu repositório
+    container_name: qbshield
+    restart: unless-stopped
+    # Para auditar REDE/PROCESSOS do host, descomente (dá visibilidade ao /proc do host):
+    # pid: host
+    # network_mode: host        # então o painel remoto fica na porta 8766 do próprio host
+    ports:
+      - "127.0.0.1:8766:8766"   # exponha só em localhost e use proxy reverso/VPN; evite 0.0.0.0 sem firewall
+    volumes:
+      - qbdata:/data
+      # arquivos do host SOMENTE LEITURA — o scanner nunca escreve neles:
+      - /www/wwwroot:/host/www:ro
+      - /var/www:/host/var-www:ro
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    environment:
+      QBSHIELD_HOME: /data
+volumes:
+  qbdata: {}

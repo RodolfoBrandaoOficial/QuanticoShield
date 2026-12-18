@@ -1,0 +1,35 @@
+<!doctype html>
+<!-- QuanticoBit.com — feito por Rodolfo Brandão (RodolfoBrandaoOficial) · disponibilizado gratuitamente -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QuanticoShield</title>
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="ui.css">
+</head>
+<body data-theme="smart">
+<div id="app">
+  <aside id="side">
+    <div class="brand"><img src="/icon.png" alt="QuanticoBit" class="logoimg"><div><b>QuanticoShield</b><small>por QuanticoBit</small></div></div>
+    <nav id="nav"></nav>
+    <div class="credit" id="credit">Desenvolvido por <b>QuanticoBit</b><br>Rodolfo Brandão · RodolfoBrandaoOficial<br><span id="ver"></span> · MIT · gratuito</div>
+  </aside>
+  <main id="main">
+    <header class="top">
+      <button id="back" class="backlink" hidden></button>
+      <span id="crumb"></span>
+      <span class="topr"><button id="skinbtn" class="hbtn" title="Tema de cor" aria-label="Tema de cor">🎨</button><button id="snd" class="hbtn" aria-label="Sons" title="Sons ligados/desligados">🔔</button><input id="search" type="search" placeholder="Buscar" hidden aria-label="Buscar"><span class="pill" id="assist"><i class="dot"></i> Assistente</span></span>
+    </header>
+    <section id="view"></section>
+    <footer id="dock"><div id="dockinfo" class="dockinfo"></div><button id="dockbtn" class="dockbtn off" disabled><svg viewBox="0 0 100 100" class="ring"><circle class="rbg" cx="50" cy="50" r="45"/><circle class="rfg" cx="50" cy="50" r="45"/></svg><span id="docklabel">Analisar</span></button></footer>
+  </main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="ui.js"></script>
+<script src="tools.js"></script>
+<script src="perf.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

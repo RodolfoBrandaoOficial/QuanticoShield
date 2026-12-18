@@ -1,0 +1,22 @@
+QuanticoShield para Windows — QuanticoBit.com (feito por Rodolfo Brandão · gratuito)
+
+INSTALAR (sem administrador)
+1. Extraia o .zip numa pasta.
+2. Dê dois cliques em "Instalar-QuanticoShield.bat".
+   Isso copia o app para %LOCALAPPDATA%\QuanticoShield e cria atalhos no Menu Iniciar e na Área de Trabalho.
+Ou só dê dois cliques em QuanticoShield.exe para usar sem instalar.
+
+SE O WINDOWS (SmartScreen) DISSER "Windows protegeu o computador"
+O app é gratuito e ainda não tem certificado pago. Clique em "Mais informações" > "Executar assim mesmo".
+Ou, no PowerShell, na pasta extraída:  Get-ChildItem . | Unblock-File
+
+COMO FUNCIONA
+- A proteção roda em segundo plano. Fechar a janela NÃO para varreduras nem a proteção em tempo real;
+  ao abrir de novo, o app continua de onde parou. Perto do relógio fica o ícone do QuanticoShield, que muda de cor:
+  VERDE = protegido · AMARELO = atenção (tempo real desligado) · VERMELHO = ameaça pendente · CINZA = parado.
+  Ao MINIMIZAR a janela ela vai para essa bandeja (some da barra de tarefas) e a proteção continua;
+  dê duplo clique no ícone para abrir de novo. Se não vir o ícone, clique na setinha "^" ao lado do relógio
+  e arraste-o para a barra (Configurações > Personalização > Barra de tarefas).
+- Para abrir ao ligar o Windows:  QuanticoShield.exe app --autostart on   (desligar: --autostart off)
+- Linha de comando completa: use "qbshield.exe" (vem no mesmo .zip).
+- Serviço de sistema (todos os usuários, como administrador): "qbshield.exe service install".

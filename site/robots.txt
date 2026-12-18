@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shield.quanticobit.com/sitemap.xml

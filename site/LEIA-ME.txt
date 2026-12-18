@@ -1,0 +1,5 @@
+Site shield.quanticobit.com (estático, já pronto)
+1. Crie o site shield.quanticobit.com no aaPanel e aponte o DNS (registro A) para o servidor.
+2. Copie TODO o conteúdo desta pasta para /www/wwwroot/shield.quanticobit.com
+3. Ative o SSL e use nginx-shield.quanticobit.com.conf como referência para os cabeçalhos de segurança.
+Sem PHP, sem JavaScript, sem banco de dados: não há o que explorar.

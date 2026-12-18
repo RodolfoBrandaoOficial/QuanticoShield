@@ -1,0 +1,10 @@
+/* QuanticoBit.com — feito por Rodolfo Brandão (RodolfoBrandaoOficial) · disponibilizado gratuitamente */
+html,body{margin:0;height:100%}
+body{display:grid;place-items:center;background:linear-gradient(160deg,#8a5db3,#5a4a99 50%,#34306e);color:#fff;font:15px/1.5 -apple-system,"Segoe UI",Roboto,sans-serif}
+.box{max-width:460px;text-align:center;background:rgba(255,255,255,.14);padding:30px 34px;border-radius:18px;backdrop-filter:blur(14px)}
+.box img{width:280px;background:none;filter:drop-shadow(0 2px 6px rgba(0,0,0,.3))}
+code{background:rgba(0,0,0,.3);padding:1px 6px;border-radius:5px}
+.box input{display:block;margin:14px auto 8px;width:180px;padding:12px;font-size:22px;letter-spacing:6px;text-align:center;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;outline:none}
+.box input:focus{border-color:#a78bfa}
+.box button{padding:10px 28px;border:0;border-radius:999px;background:linear-gradient(135deg,#7c5cff,#3ec5ff);color:#fff;font-size:15px;cursor:pointer}
+.box .err{color:#ff8a8a;min-height:1.2em}

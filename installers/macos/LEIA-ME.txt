@@ -1,0 +1,29 @@
+QuanticoShield — QuanticoBit.com (feito por Rodolfo Brandão · gratuito)
+
+INSTALAR
+1. Arraste "QuanticoShield" para a pasta "Applications" (Aplicativos).
+2. Dê dois cliques em "Autorizar QuanticoShield.command" (ele faz os 3 comandos abaixo por você).
+3. Abra pelo Launchpad ou pela pasta Aplicativos.
+
+SE O MAC DISSER "não pode ser verificado" / "danificado" / der erro de permissão
+O app é gratuito e não tem o certificado pago da Apple, então o macOS pede sua autorização uma vez.
+No Terminal, cole (uma linha de cada vez):
+  xattr -dr com.apple.quarantine "/Applications/QuanticoShield.app"
+  sudo codesign --force --deep --sign - "/Applications/QuanticoShield.app"
+  sudo spctl --add --label "QuanticoShield" "/Applications/QuanticoShield.app"
+Alternativa sem Terminal: botão direito no app > Abrir > Abrir.
+Ou: Ajustes do Sistema > Privacidade e Segurança > role até "Abrir mesmo assim".
+
+ACESSO TOTAL AO DISCO (para ele enxergar todas as pastas)
+O macOS não deixa dar essa permissão por comando. Abra a tela certa com:
+  open "x-apple.systempreferences:com.apple.preference.security?Privacy_AllFiles"
+clique no "+" e escolha o QuanticoShield.
+
+COMO FUNCIONA
+- A proteção roda em segundo plano. Fechar a janela NÃO para varreduras nem a proteção em tempo real;
+  ao abrir de novo, o app continua de onde parou.
+- Um ícone "QS" fica na barra de menus e muda de cor: 🟢 protegido · 🟡 atenção (tempo real desligado) · 🔴 ameaça pendente · ⚪ parado.
+  Menu: Abrir QuanticoShield / Análise rápida / Tempo real / Relatório / Encerrar proteção e sair.
+- Abrir ao ligar o Mac:  /Applications/QuanticoShield.app/Contents/MacOS/qbshield-arm64 app --autostart on
+  (em Mac Intel use qbshield-amd64)
+- Bases do ClamAV (403 na CDN): brew install clamav && sudo qbshield update --freshclam

@@ -1,0 +1,31 @@
+<!doctype html>
+<!-- QuanticoBit.com — feito por Rodolfo Brandão (RodolfoBrandaoOficial) · disponibilizado gratuitamente -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QuanticoShield · Painel rápido</title>
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="tray.css">
+</head>
+<body class="lvl-ok">
+<main id="tp">
+  <header>
+    <div><h1>Saúde do <span id="kind">computador</span>: <b id="lvl">…</b></h1><p id="model">&nbsp;</p></div>
+    <img src="/icon.png" alt="QuanticoShield" class="logo">
+  </header>
+  <section class="grid" id="grid"></section>
+  <section class="rec" id="rec" hidden>
+    <h2>Recomendação de Hoje</h2>
+    <div class="card recc"><div class="recic" id="recic"></div><div><b id="rect"></b><p id="rectx"></p><button id="recbtn" class="cta"></button></div></div>
+  </section>
+  <footer>
+    <button id="fapp" class="ico" aria-label="Abrir o QuanticoShield" title="Abrir o QuanticoShield"></button>
+    <button id="fopen" class="link">Abrir QuanticoShield</button>
+    <button id="fset" class="ico" aria-label="Configurações" title="Configurações"></button>
+  </footer>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="tray.js"></script>
+</body>
+</html>
